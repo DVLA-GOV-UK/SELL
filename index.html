@@ -1,0 +1,1795 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="govuk-template"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Tell DVLA you've sold, transferred or bought a vehicle</title>
+<!-- Page content and HTML from the supplied offline captures. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). This practice file is not a government service.
+CSS portions: GOV.UK Frontend 5.13.0 (styles only, no government identity, crests or font assets).
+The MIT License (MIT)
+Copyright (C) 2017 Crown Copyright (Government Digital Service)
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. -->
+<style>.govuk-link{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-decoration:underline;text-decoration-thickness:max(1px,.0625rem);text-underline-offset:.1578em}@media print{.govuk-link{font-family:sans-serif}}.govuk-link:hover{text-decoration-thickness:max(3px,.1875rem,.12em);-webkit-text-decoration-skip-ink:none;text-decoration-skip-ink:none;-webkit-text-decoration-skip:none;text-decoration-skip:none}.govuk-link:focus{outline:3px solid transparent;background-color:#fd0;box-shadow:0 -2px #fd0,0 4px #0b0c0c;text-decoration:none}@supports not (text-wrap:balance){.govuk-link:focus{-webkit-box-decoration-break:clone;box-decoration-break:clone}}.govuk-link:link{color:#1d70b8}.govuk-link:visited{color:#4c2c92}.govuk-link:hover{color:#003078}.govuk-link:active,.govuk-link:focus{color:#0b0c0c}@media print{[href^="/"].govuk-link:after{content:" (" attr(href) ")";font-size:90%;word-wrap:break-word}}.govuk-list{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;color:#0b0c0c;margin-top:0;margin-bottom:15px;padding-left:0;list-style-type:none}@media print{.govuk-list{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-list{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-list{font-size:14pt;line-height:1.15;color:#000}}@media (min-width:40.0625em){.govuk-list{margin-bottom:20px}}.govuk-list .govuk-list{margin-top:10px}.govuk-list>li{margin-bottom:5px}.govuk-list--bullet{padding-left:20px;list-style-type:disc}.govuk-list--bullet>li,.govuk-list--number>li{margin-bottom:0}@media (min-width:40.0625em){.govuk-list--bullet>li,.govuk-list--number>li{margin-bottom:5px}}.govuk-heading-xl{color:#0b0c0c;font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:700;font-size:2rem;line-height:1.09375;display:block;margin-top:0;margin-bottom:30px}@media print{.govuk-heading-xl{color:#000;font-family:sans-serif}}@media (min-width:40.0625em){.govuk-heading-xl{font-size:3rem;line-height:1.0416666667}}@media print{.govuk-heading-xl{font-size:32pt;line-height:1.15}}@media (min-width:40.0625em){.govuk-heading-xl{margin-bottom:50px}}.govuk-heading-l{color:#0b0c0c;font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:700;font-size:1.5rem;line-height:1.0416666667;display:block;margin-top:0;margin-bottom:20px}@media print{.govuk-heading-l{color:#000;font-family:sans-serif}}@media (min-width:40.0625em){.govuk-heading-l{font-size:2.25rem;line-height:1.1111111111}}@media print{.govuk-heading-l{font-size:24pt;line-height:1.05}}@media (min-width:40.0625em){.govuk-heading-l{margin-bottom:30px}}.govuk-heading-m{color:#0b0c0c;font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:700;font-size:1.125rem;line-height:1.1111111111;display:block;margin-top:0;margin-bottom:15px}@media print{.govuk-heading-m{color:#000;font-family:sans-serif}}@media (min-width:40.0625em){.govuk-heading-m{font-size:1.5rem;line-height:1.25}}@media print{.govuk-heading-m{font-size:18pt;line-height:1.15}}@media (min-width:40.0625em){.govuk-heading-m{margin-bottom:20px}}.govuk-heading-s{color:#0b0c0c;font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:700;font-size:1rem;line-height:1.25;display:block;margin-top:0;margin-bottom:15px}@media print{.govuk-heading-s{color:#000;font-family:sans-serif}}@media (min-width:40.0625em){.govuk-heading-s{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-heading-s{font-size:14pt;line-height:1.15}}@media (min-width:40.0625em){.govuk-heading-s{margin-bottom:20px}}.govuk-caption-xl{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1.125rem;line-height:1.1111111111;display:block;margin-bottom:5px;color:#505a5f}@media print{.govuk-caption-xl{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-caption-xl{font-size:1.6875rem;line-height:1.1111111111}}@media print{.govuk-caption-xl{font-size:18pt;line-height:1.15}}.govuk-caption-l{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1.125rem;line-height:1.1111111111;display:block;margin-bottom:5px;color:#505a5f}@media print{.govuk-caption-l{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-caption-l{font-size:1.5rem;line-height:1.25}}@media print{.govuk-caption-l{font-size:18pt;line-height:1.15}}@media (min-width:40.0625em){.govuk-caption-l{margin-bottom:0}}.govuk-body,.govuk-body-m{color:#0b0c0c;font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;margin-top:0;margin-bottom:15px}@media print{.govuk-body,.govuk-body-m{color:#000;font-family:sans-serif}}@media (min-width:40.0625em){.govuk-body,.govuk-body-m{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-body,.govuk-body-m{font-size:14pt;line-height:1.15}}@media (min-width:40.0625em){.govuk-body,.govuk-body-m{margin-bottom:20px}}.govuk-body-s{color:#0b0c0c;font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:.875rem;line-height:1.1428571429;margin-top:0;margin-bottom:15px}@media print{.govuk-body-s{color:#000;font-family:sans-serif}}@media (min-width:40.0625em){.govuk-body-s{font-size:1rem;line-height:1.25}}@media print{.govuk-body-s{font-size:14pt;line-height:1.2}}@media (min-width:40.0625em){.govuk-body-s{margin-bottom:20px}}.govuk-body-l+.govuk-heading-l,.govuk-body-lead+.govuk-heading-l{padding-top:5px}@media (min-width:40.0625em){.govuk-body-l+.govuk-heading-l,.govuk-body-lead+.govuk-heading-l{padding-top:10px}}.govuk-body+.govuk-heading-l,.govuk-body-m+.govuk-heading-l,.govuk-body-s+.govuk-heading-l,.govuk-list+.govuk-heading-l{padding-top:15px}@media (min-width:40.0625em){.govuk-body+.govuk-heading-l,.govuk-body-m+.govuk-heading-l,.govuk-body-s+.govuk-heading-l,.govuk-list+.govuk-heading-l{padding-top:20px}}.govuk-body+.govuk-heading-m,.govuk-body+.govuk-heading-s,.govuk-body-m+.govuk-heading-m,.govuk-body-m+.govuk-heading-s,.govuk-body-s+.govuk-heading-m,.govuk-body-s+.govuk-heading-s,.govuk-list+.govuk-heading-m,.govuk-list+.govuk-heading-s{padding-top:5px}@media (min-width:40.0625em){.govuk-body+.govuk-heading-m,.govuk-body+.govuk-heading-s,.govuk-body-m+.govuk-heading-m,.govuk-body-m+.govuk-heading-s,.govuk-body-s+.govuk-heading-m,.govuk-body-s+.govuk-heading-s,.govuk-list+.govuk-heading-m,.govuk-list+.govuk-heading-s{padding-top:10px}}.govuk-button-group{margin-bottom:5px;display:flex;flex-direction:column;align-items:center}@media (min-width:40.0625em){.govuk-button-group{margin-bottom:15px}}.govuk-button-group .govuk-link{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.1875;display:inline-block;max-width:100%;margin-top:5px;margin-bottom:20px;text-align:center}@media print{.govuk-button-group .govuk-link{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-button-group .govuk-link{font-size:1.1875rem;line-height:1}}@media print{.govuk-button-group .govuk-link{font-size:14pt;line-height:19px}}.govuk-button-group .govuk-button{margin-bottom:17px}@media (min-width:40.0625em){.govuk-button-group{margin-right:-15px;flex-direction:row;flex-wrap:wrap;align-items:baseline}.govuk-button-group .govuk-button,.govuk-button-group .govuk-link{margin-right:15px}.govuk-button-group .govuk-link{text-align:left}}.govuk-form-group{margin-bottom:20px}.govuk-form-group:after{content:"";display:block;clear:both}@media (min-width:40.0625em){.govuk-form-group{margin-bottom:30px}}.govuk-form-group .govuk-form-group:last-of-type{margin-bottom:0}.govuk-form-group--error .govuk-form-group{padding:0;border:0}.govuk-grid-row{margin-right:-15px;margin-left:-15px}.govuk-grid-row:after{content:"";display:block;clear:both}.govuk-grid-column-one-third{box-sizing:border-box;width:100%;padding:0 15px}@media (min-width:40.0625em){.govuk-grid-column-one-third{width:33.3333333333%;float:left}}.govuk-grid-column-two-thirds{box-sizing:border-box;width:100%;padding:0 15px}@media (min-width:40.0625em){.govuk-grid-column-two-thirds{width:66.6666666667%;float:left}}.govuk-main-wrapper{display:block;padding-top:20px;padding-bottom:20px}@media (min-width:40.0625em){.govuk-main-wrapper{padding-top:40px;padding-bottom:40px}}.govuk-template{background-color:#f3f2f1;-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%}.govuk-template--rebranded{background-color:#f4f8fb}@supports ((position:-webkit-sticky) or (position:sticky)){.govuk-template{scroll-padding-top:60px}.govuk-template:not(:has(.govuk-exit-this-page)){scroll-padding-top:0}}@media screen{.govuk-template{overflow-y:scroll}}.govuk-template__body{margin:0;background-color:#fff}.govuk-width-container{max-width:960px;margin-right:15px;margin-left:15px}@supports (margin:max(calc(0px))){.govuk-width-container{margin-right:max(15px,calc(15px + env(safe-area-inset-right)));margin-left:max(15px,calc(15px + env(safe-area-inset-left)))}}@media (min-width:40.0625em){.govuk-width-container{margin-right:30px;margin-left:30px}@supports (margin:max(calc(0px))){.govuk-width-container{margin-right:max(30px,calc(15px + env(safe-area-inset-right)));margin-left:max(30px,calc(15px + env(safe-area-inset-left)))}}}@media (min-width:1020px){.govuk-width-container{margin-right:auto;margin-left:auto}@supports (margin:max(calc(0px))){.govuk-width-container{margin-right:auto;margin-left:auto}}}.govuk-back-link{font-size:.875rem;line-height:1.1428571429;font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-decoration:underline;text-decoration-thickness:max(1px,.0625rem);text-underline-offset:.1578em;display:inline-block;position:relative;margin-top:15px;margin-bottom:15px;padding-left:.875em}@media (min-width:40.0625em){.govuk-back-link{font-size:1rem;line-height:1.25}}@media print{.govuk-back-link{font-size:14pt;line-height:1.2;font-family:sans-serif}}.govuk-back-link:hover{text-decoration-thickness:max(3px,.1875rem,.12em);-webkit-text-decoration-skip-ink:none;text-decoration-skip-ink:none;-webkit-text-decoration-skip:none;text-decoration-skip:none}.govuk-back-link:focus{outline:3px solid transparent;color:#0b0c0c;background-color:#fd0;box-shadow:0 -2px #fd0,0 4px #0b0c0c;text-decoration:none}@supports not (text-wrap:balance){.govuk-back-link:focus{-webkit-box-decoration-break:clone;box-decoration-break:clone}}.govuk-back-link:link,.govuk-back-link:visited{color:#0b0c0c}@media print{.govuk-back-link:link,.govuk-back-link:visited{color:#000}}.govuk-back-link:hover{color:rgba(11,12,12,.99)}.govuk-back-link:active,.govuk-back-link:focus{color:#0b0c0c}@media print{.govuk-back-link:active,.govuk-back-link:focus{color:#000}}.govuk-back-link:before{content:"";display:block;position:absolute;top:0;bottom:0;left:.1875em;width:.4375em;height:.4375em;margin:auto 0;transform:rotate(225deg);border:solid;border-width:1px 1px 0 0;border-color:#505a5f}@supports (border-width:max(0px)){.govuk-back-link:before{border-width:max(1px,.0625em) max(1px,.0625em) 0 0;font-size:max(16px,1em)}}.govuk-back-link:focus:before{border-color:#0b0c0c}.govuk-back-link:after{content:"";position:absolute;top:-14px;right:0;bottom:-14px;left:0}.govuk-breadcrumbs{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:.875rem;line-height:1.1428571429;color:#0b0c0c;margin-top:15px;margin-bottom:10px}@media print{.govuk-breadcrumbs{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-breadcrumbs{font-size:1rem;line-height:1.25}}@media print{.govuk-breadcrumbs{font-size:14pt;line-height:1.2;color:#000}}.govuk-breadcrumbs__list{margin:0;padding:0;list-style-type:none}.govuk-breadcrumbs__list:after{content:"";display:block;clear:both}.govuk-breadcrumbs__list-item{display:inline-block;position:relative;margin-bottom:5px;margin-left:.625em;padding-left:.9784375em;float:left}.govuk-breadcrumbs__list-item:before{content:"";display:block;position:absolute;top:0;bottom:0;left:-.206875em;width:.4375em;height:.4375em;margin:auto 0;transform:rotate(45deg);border:solid;border-width:1px 1px 0 0;border-color:#505a5f}@supports (border-width:max(0px)){.govuk-breadcrumbs__list-item:before{border-width:max(1px,.0625em) max(1px,.0625em) 0 0;font-size:max(16px,1em)}}.govuk-breadcrumbs__list-item:first-child{margin-left:0;padding-left:0}.govuk-breadcrumbs__list-item:first-child:before{content:none;display:none}.govuk-breadcrumbs__link{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-decoration:underline;text-decoration-thickness:max(1px,.0625rem);text-underline-offset:.1578em}@media print{.govuk-breadcrumbs__link{font-family:sans-serif}}.govuk-breadcrumbs__link:hover{text-decoration-thickness:max(3px,.1875rem,.12em);-webkit-text-decoration-skip-ink:none;text-decoration-skip-ink:none;-webkit-text-decoration-skip:none;text-decoration-skip:none}.govuk-breadcrumbs__link:focus{outline:3px solid transparent;color:#0b0c0c;background-color:#fd0;box-shadow:0 -2px #fd0,0 4px #0b0c0c;text-decoration:none}@supports not (text-wrap:balance){.govuk-breadcrumbs__link:focus{-webkit-box-decoration-break:clone;box-decoration-break:clone}}.govuk-breadcrumbs__link:link,.govuk-breadcrumbs__link:visited{color:#0b0c0c}@media print{.govuk-breadcrumbs__link:link,.govuk-breadcrumbs__link:visited{color:#000}}.govuk-breadcrumbs__link:hover{color:rgba(11,12,12,.99)}.govuk-breadcrumbs__link:active,.govuk-breadcrumbs__link:focus{color:#0b0c0c}@media print{.govuk-breadcrumbs__link:active,.govuk-breadcrumbs__link:focus{color:#000}}@media (max-width:40.0525em){.govuk-breadcrumbs--collapse-on-mobile .govuk-breadcrumbs__list-item{display:none}.govuk-breadcrumbs--collapse-on-mobile .govuk-breadcrumbs__list-item:first-child,.govuk-breadcrumbs--collapse-on-mobile .govuk-breadcrumbs__list-item:last-child{display:inline-block}.govuk-breadcrumbs--collapse-on-mobile .govuk-breadcrumbs__list-item:before{top:.375em;margin:0}.govuk-breadcrumbs--collapse-on-mobile .govuk-breadcrumbs__list{display:flex}}.govuk-breadcrumbs--inverse,.govuk-breadcrumbs--inverse .govuk-breadcrumbs__link:link,.govuk-breadcrumbs--inverse .govuk-breadcrumbs__link:visited{color:#fff}.govuk-breadcrumbs--inverse .govuk-breadcrumbs__link:active,.govuk-breadcrumbs--inverse .govuk-breadcrumbs__link:hover{color:hsla(0,0%,100%,.99)}.govuk-breadcrumbs--inverse .govuk-breadcrumbs__link:focus{color:#0b0c0c}.govuk-breadcrumbs--inverse .govuk-breadcrumbs__list-item:before{border-color:currentcolor}.govuk-button{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.1875;box-sizing:border-box;display:inline-block;position:relative;width:100%;margin:0 0 22px;padding:8px 10px 7px;border:2px solid transparent;border-radius:0;color:#fff;background-color:#00703c;box-shadow:0 2px 0 #002d18;text-align:center;vertical-align:top;cursor:pointer;-webkit-appearance:none}@media print{.govuk-button{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-button{font-size:1.1875rem;line-height:1}}@media print{.govuk-button{font-size:14pt;line-height:19px}}@media (min-width:40.0625em){.govuk-button{margin-bottom:32px;width:auto}}.govuk-button:active,.govuk-button:hover,.govuk-button:link,.govuk-button:visited{color:#fff;text-decoration:none}.govuk-button::-moz-focus-inner{padding:0;border:0}.govuk-button:hover{background-color:#005a30}.govuk-button:active{top:2px}.govuk-button:focus{border-color:#fd0;outline:3px solid transparent;box-shadow:inset 0 0 0 1px #fd0}.govuk-button:focus:not(:active):not(:hover){border-color:#fd0;color:#0b0c0c;background-color:#fd0;box-shadow:0 2px 0 #0b0c0c}.govuk-button:before{content:"";display:block;position:absolute;top:-2px;right:-2px;bottom:-4px;left:-2px;background:transparent}.govuk-button:active:before{top:-4px}.govuk-button[disabled]{opacity:.5}.govuk-button[disabled]:hover{background-color:#00703c;cursor:not-allowed}.govuk-button[disabled]:active{top:0;box-shadow:0 2px 0 #002d18}.govuk-button--start{font-weight:700;font-size:1.125rem;line-height:1;display:inline-flex;min-height:auto;justify-content:center}@media (min-width:40.0625em){.govuk-button--start{font-size:1.5rem;line-height:1}}@media print{.govuk-button--start{font-size:18pt;line-height:1}}.govuk-button__start-icon{margin-left:5px;vertical-align:middle;flex-shrink:0;align-self:center;forced-color-adjust:auto}@media (min-width:48.0625em){.govuk-button__start-icon{margin-left:10px}}.govuk-error-message{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:700;font-size:1rem;line-height:1.25;display:block;margin-top:0;margin-bottom:15px;clear:both;color:#d4351c}@media print{.govuk-error-message{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-error-message{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-error-message{font-size:14pt;line-height:1.15}}.govuk-hint{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;margin-bottom:15px;color:#505a5f}@media print{.govuk-hint{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-hint{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-hint{font-size:14pt;line-height:1.15}}.govuk-fieldset__legend:not(.govuk-fieldset__legend--m):not(.govuk-fieldset__legend--l):not(.govuk-fieldset__legend--xl)+.govuk-hint,.govuk-label:not(.govuk-label--m):not(.govuk-label--l):not(.govuk-label--xl)+.govuk-hint{margin-bottom:10px}.govuk-fieldset__legend+.govuk-hint{margin-top:-5px}.govuk-label{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;color:#0b0c0c;display:block;margin-bottom:5px}@media print{.govuk-label{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-label{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-label{font-size:14pt;line-height:1.15;color:#000}}.govuk-character-count .govuk-form-group,.govuk-character-count .govuk-textarea{margin-bottom:5px}.govuk-fieldset{min-width:0;margin:0;padding:0;border:0}.govuk-fieldset:after{content:"";display:block;clear:both}@supports not (caret-color:auto){.govuk-fieldset,x:-moz-any-link{display:table-cell}}.govuk-fieldset__legend{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;color:#0b0c0c;box-sizing:border-box;display:table;max-width:100%;margin-bottom:10px;padding:0;white-space:normal}@media print{.govuk-fieldset__legend{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-fieldset__legend{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-fieldset__legend{font-size:14pt;line-height:1.15;color:#000}}.govuk-fieldset__legend--l,.govuk-fieldset__legend--m,.govuk-fieldset__legend--xl{font-weight:700;margin-bottom:15px}.govuk-fieldset__legend--l{font-size:1.5rem;line-height:1.0416666667}@media (min-width:40.0625em){.govuk-fieldset__legend--l{font-size:2.25rem;line-height:1.1111111111}}@media print{.govuk-fieldset__legend--l{font-size:24pt;line-height:1.05}}.govuk-fieldset__heading{margin:0;font-size:inherit;font-weight:inherit}.govuk-label:not(.govuk-label--m):not(.govuk-label--l):not(.govuk-label--xl)+.govuk-checkboxes__hint{margin-bottom:0}.govuk-checkboxes__input:disabled+.govuk-checkboxes__label,.govuk-checkboxes__input:disabled~.govuk-hint{opacity:.5}.govuk-template--rebranded .govuk-cookie-banner{background-color:#f4f8fb}.govuk-input{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;box-sizing:border-box;width:100%;height:2.5rem;margin-top:0;padding:5px;border:2px solid #0b0c0c;border-radius:0;-webkit-appearance:none;appearance:none}@media print{.govuk-input{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-input{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-input{font-size:14pt;line-height:1.15}}.govuk-input:focus{outline:3px solid #fd0;outline-offset:0;box-shadow:inset 0 0 0 2px}.govuk-input:disabled{opacity:.5;color:inherit;background-color:transparent;cursor:not-allowed}.govuk-input::-webkit-inner-spin-button,.govuk-input::-webkit-outer-spin-button{margin:0;-webkit-appearance:none}.govuk-input[type=number]{-moz-appearance:textfield}.govuk-input--width-20{max-width:20.5em}.govuk-input--width-10{max-width:11.5em}.govuk-input__wrapper .govuk-input{flex:0 1 auto}.govuk-input__wrapper .govuk-input:focus{z-index:1}@media (max-width:19.99em){.govuk-input__wrapper .govuk-input{max-width:100%}}.govuk-details{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;color:#0b0c0c;margin-bottom:20px;display:block}@media print{.govuk-details{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-details{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-details{font-size:14pt;line-height:1.15;color:#000}}@media (min-width:40.0625em){.govuk-details{margin-bottom:30px}}.govuk-details__summary{display:block}.govuk-details[open] .govuk-details__summary{margin-bottom:5px}.govuk-details__summary-text>:first-child{margin-top:0}.govuk-details__summary-text>:last-child,.govuk-details__summary-text>:only-child{margin-bottom:0}.govuk-details__text{padding-top:15px;padding-bottom:15px;padding-left:20px}.govuk-details__text p{margin-top:0;margin-bottom:20px}.govuk-details__text>:last-child{margin-bottom:0}@media screen\0{.govuk-details{border-left:10px solid #b1b4b6}.govuk-details__summary{margin-top:15px}.govuk-details__summary-text{font-weight:700;margin-bottom:15px;padding-left:20px}}@media screen\0 and (min-width:40.0625em){.govuk-details__summary-text{margin-bottom:20px}}@supports not (-ms-ime-align:auto){.govuk-details__summary{position:relative;width:-webkit-fit-content;width:fit-content;padding-left:25px;color:#1d70b8;cursor:pointer}.govuk-details__summary:hover{color:#003078}.govuk-details__summary:focus{outline:3px solid transparent;color:#0b0c0c;background-color:#fd0;box-shadow:0 -2px #fd0,0 4px #0b0c0c;text-decoration:none}@supports not (text-wrap:balance){.govuk-details__summary:focus{-webkit-box-decoration-break:clone;box-decoration-break:clone}}.govuk-details__summary-text{text-decoration:underline;text-decoration-thickness:max(1px,.0625rem);text-underline-offset:.1578em}.govuk-details__summary:hover .govuk-details__summary-text{text-decoration-thickness:max(3px,.1875rem,.12em);-webkit-text-decoration-skip-ink:none;text-decoration-skip-ink:none;-webkit-text-decoration-skip:none;text-decoration-skip:none}.govuk-details__summary:focus .govuk-details__summary-text{text-decoration:none}.govuk-details__summary::-webkit-details-marker{display:none}.govuk-details__summary:before{content:"";position:absolute;top:-1px;bottom:0;left:0;margin:auto;display:block;width:0;height:0;-webkit-clip-path:polygon(0 0,100% 50%,0 100%);clip-path:polygon(0 0,100% 50%,0 100%);border-color:transparent;border-style:solid;border-width:7px 0 7px 12.124px;border-left-color:inherit}.govuk-details[open]>.govuk-details__summary:before{display:block;width:0;height:0;-webkit-clip-path:polygon(0 0,50% 100%,100% 0);clip-path:polygon(0 0,50% 100%,100% 0);border-color:transparent;border-style:solid;border-width:12.124px 7px 0;border-top-color:inherit}.govuk-details__text{border-left:5px solid #b1b4b6}}.govuk-template--rebranded .govuk-footer{background:#f4f8fb}.govuk-template--rebranded .govuk-footer__section-break{border-bottom-color:#8eb8dc}.govuk-template--rebranded .govuk-footer__heading{border-bottom-color:#8eb8dc}.govuk-template--rebranded .govuk-header{border-bottom:1px solid transparent;background:#1d70b8}.govuk-template--rebranded .govuk-header__container{margin-bottom:0;padding-top:0;border-bottom:none}.govuk-template--rebranded .govuk-header__logotype{margin-right:.4375rem;margin-bottom:2px}.govuk-template--rebranded .govuk-header__logotype:last-child{margin-right:0}.govuk-template--rebranded .govuk-header__product-name{margin-top:0;margin-bottom:-.0625rem;font-size:1.9375rem;letter-spacing:-.015em;forced-color-adjust:none}@media screen and (forced-colors:active){.govuk-template--rebranded .govuk-header__product-name{color:LinkText;background:transparent}}@media (min-width:40.0625em){.govuk-template--rebranded .govuk-header__product-name{margin-top:0}}@media (min-width:48.0625em){.govuk-template--rebranded .govuk-header__product-name{margin-top:0}}.govuk-template--rebranded .govuk-header__link--homepage{display:inline;word-spacing:-.375rem}.govuk-template--rebranded .govuk-header__link--homepage>*{word-spacing:0}.govuk-template--rebranded .govuk-header__link--homepage:not(:focus){background-color:#1d70b8}.govuk-template--rebranded .govuk-header__service-name{margin-bottom:15px}@media (min-width:48.0625em){.govuk-template--rebranded .govuk-header__service-name{margin:19px 0 11px}}.govuk-template--rebranded .govuk-header__logo{margin-bottom:0;padding-top:16px;padding-bottom:12px}@media (max-width:19.99em){.govuk-template--rebranded .govuk-header__navigation{padding-bottom:15px}}@media (min-width:48.0625em){.govuk-template--rebranded .govuk-header__navigation{margin-bottom:0;padding:22px 0 8px}.govuk-template--rebranded .govuk-header__service-name+.govuk-header__navigation{padding-top:0;padding-bottom:15px}}@media (min-width:20em) and (max-width:48.0525em){.govuk-template--rebranded .govuk-header__navigation-list{padding-bottom:15px}}.govuk-template--rebranded .govuk-header__navigation-item{padding-top:15px;border-bottom-color:#fff}@media (min-width:48.0625em){.govuk-template--rebranded .govuk-header__navigation-item{padding-top:5px}}.govuk-template--rebranded .govuk-header__navigation-item a{font-weight:400}.govuk-template--rebranded .govuk-header__navigation-item--active a{font-weight:700}.govuk-template--rebranded .govuk-header__navigation-item--active a:hover,.govuk-template--rebranded .govuk-header__navigation-item--active a:link,.govuk-template--rebranded .govuk-header__navigation-item--active a:visited{color:inherit}.govuk-header__navigation-item--active a:focus,.govuk-template--rebranded .govuk-header__navigation-item--active a:focus{color:#0b0c0c}.govuk-tag{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;display:inline-block;max-width:160px;margin-top:-2px;margin-bottom:-3px;padding:2px 8px 3px;color:#0c2d4a;background-color:#bbd4ea;text-decoration:none;overflow-wrap:break-word}@media print{.govuk-tag{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-tag{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-tag{font-size:14pt;line-height:1.15}}@media screen and (forced-colors:active){.govuk-tag{font-weight:700}}.govuk-radios__item{display:flex;flex-wrap:wrap;position:relative;margin-bottom:10px}.govuk-radios__item:last-child,.govuk-radios__item:last-of-type{margin-bottom:0}.govuk-radios__input{z-index:1;width:44px;height:44px;margin:0;opacity:0;cursor:pointer}.govuk-radios__label{align-self:center;max-width:calc(100% - 74px);margin-bottom:0;padding:7px 15px;cursor:pointer;touch-action:manipulation}.govuk-radios__label:before{content:"";box-sizing:border-box;position:absolute;top:2px;left:2px;width:40px;height:40px;border:2px solid;border-radius:50%;background:transparent}.govuk-radios__label:after{content:"";position:absolute;top:12px;left:12px;width:0;height:0;border:10px solid;border-radius:50%;opacity:0;background:currentcolor}.govuk-label:not(.govuk-label--m):not(.govuk-label--l):not(.govuk-label--xl)+.govuk-radios__hint{margin-bottom:0}.govuk-radios__input:focus+.govuk-radios__label:before{border-width:4px;outline:3px solid transparent;outline-offset:1px;box-shadow:0 0 0 4px #fd0}@media (-ms-high-contrast:active),screen and (forced-colors:active){.govuk-radios__input:focus+.govuk-radios__label:before{outline-color:Highlight}}.govuk-radios__input:checked+.govuk-radios__label:after{opacity:1}.govuk-radios__input:disabled,.govuk-radios__input:disabled+.govuk-radios__label{cursor:not-allowed}.govuk-radios__input:disabled+.govuk-radios__label,.govuk-radios__input:disabled~.govuk-hint{opacity:.5}@media (min-width:40.0625em){.govuk-radios--inline .govuk-radios__item{margin-right:20px}}.govuk-radios__conditional{margin-bottom:15px;margin-left:20px;padding-left:35px;border-left:4px solid #b1b4b6}@media (min-width:40.0625em){.govuk-radios__conditional{margin-bottom:20px}}.govuk-frontend-supported .govuk-radios__conditional--hidden{display:none}.govuk-radios--small .govuk-radios__item,.govuk-radios__conditional>:last-child{margin-bottom:0}.govuk-radios--small .govuk-radios__input{margin-left:-10px}.govuk-radios--small .govuk-radios__label{padding-left:1px}.govuk-radios--small .govuk-radios__label:before{top:10px;left:0;width:24px;height:24px}.govuk-radios--small .govuk-radios__label:after{top:17px;left:7px;border-width:5px}.govuk-radios--small .govuk-radios__conditional{margin-left:10px;padding-left:20px}.govuk-radios--small .govuk-radios__item:hover .govuk-radios__input:not(:disabled)+.govuk-radios__label:before{outline:4px dashed transparent;outline-offset:1px;box-shadow:0 0 0 10px #b1b4b6}.govuk-radios--small .govuk-radios__item:hover .govuk-radios__input:focus+.govuk-radios__label:before{box-shadow:0 0 0 4px 0 0 0 10px #fd0 #b1b4b6}@media (-ms-high-contrast:active),screen and (forced-colors:active){.govuk-radios--small .govuk-radios__item:hover .govuk-radios__input:focus+.govuk-radios__label:before{outline-color:Highlight}}@media (hover:none),(pointer:coarse){.govuk-radios--small .govuk-radios__item:hover .govuk-radios__input:not(:disabled)+.govuk-radios__label:before{box-shadow:none}.govuk-radios--small .govuk-radios__item:hover .govuk-radios__input:focus+.govuk-radios__label:before{box-shadow:0 0 0 4px #fd0}}.govuk-template--rebranded .govuk-service-navigation{border-bottom-color:#8eb8dc;background-color:#f4f8fb}@media (min-width:40.0625em){.govuk-template--rebranded .govuk-service-navigation__item,.govuk-template--rebranded .govuk-service-navigation__service-name{padding:15px 0;line-height:1.5263157895}}@media (min-width:40.0625em){.govuk-template--rebranded .govuk-service-navigation__item--active{padding-bottom:10px}}.govuk-template--rebranded .govuk-service-navigation--inverse{border-bottom:none;color:#fff;background-color:#1d70b8}.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-width-container{border-color:#8eb8dc;border-style:solid;border-width:1px 0}.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-service-navigation__container{margin-top:-1px}.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-service-navigation__item,.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-service-navigation__service-name{border-color:#fff}.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-service-navigation__link:link,.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-service-navigation__link:visited{color:#fff}.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-service-navigation__link:active,.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-service-navigation__link:hover{color:hsla(0,0%,100%,.99)}.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-service-navigation__link:focus{color:#0b0c0c}.govuk-template--rebranded .govuk-service-navigation--inverse .govuk-service-navigation__toggle:not(:focus){color:currentcolor}.govuk-skip-link{text-decoration:underline;text-decoration-thickness:max(1px,.0625rem);text-underline-offset:.1578em;font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:.875rem;line-height:1.1428571429;display:block;padding:10px 15px}.govuk-skip-link:not(:active):not(:focus):not(.\:focus){position:absolute!important;width:1px!important;height:1px!important;margin:0!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;-webkit-clip-path:inset(50%)!important;clip-path:inset(50%)!important;border:0!important;white-space:nowrap!important;-webkit-user-select:none;-ms-user-select:none;user-select:none}.govuk-skip-link:link,.govuk-skip-link:visited{color:#0b0c0c}@media print{.govuk-skip-link:link,.govuk-skip-link:visited{color:#000}}.govuk-skip-link:hover{color:rgba(11,12,12,.99)}.govuk-skip-link:active,.govuk-skip-link:focus{color:#0b0c0c}@media print{.govuk-skip-link:active,.govuk-skip-link:focus{color:#000}.govuk-skip-link{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-skip-link{font-size:1rem;line-height:1.25}}@media print{.govuk-skip-link{font-size:14pt;line-height:1.2}}@supports (padding:max(calc(0px))){.govuk-skip-link{padding-right:max(15px,calc(15px + env(safe-area-inset-right)));padding-left:max(15px,calc(15px + env(safe-area-inset-left)))}}.govuk-skip-link:focus{outline:3px solid #fd0;outline-offset:0;background-color:#fd0}.govuk-summary-list{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;color:#0b0c0c;margin:0 0 20px}@media print{.govuk-summary-list{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-summary-list{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-summary-list{font-size:14pt;line-height:1.15;color:#000}}@media (min-width:40.0625em){.govuk-summary-list{display:table;width:100%;table-layout:fixed;border-collapse:collapse;margin-bottom:30px}}.govuk-summary-list__row{border-bottom:1px solid #b1b4b6}@media (max-width:40.0525em){.govuk-summary-list__row{margin-bottom:15px}}@media (min-width:40.0625em){.govuk-summary-list__row{display:table-row}}.govuk-summary-list__row:not(.govuk-summary-list__row--no-actions)>:last-child{padding-right:0}.govuk-summary-list__actions,.govuk-summary-list__key,.govuk-summary-list__value{margin:0}@media (min-width:40.0625em){.govuk-summary-list__actions,.govuk-summary-list__key,.govuk-summary-list__value{display:table-cell;padding-top:10px;padding-right:20px;padding-bottom:10px}}.govuk-summary-list__actions{margin-bottom:15px}@media (min-width:40.0625em){.govuk-summary-list__actions{width:20%;text-align:right}}.govuk-summary-list__key,.govuk-summary-list__value{word-wrap:break-word;overflow-wrap:break-word}.govuk-summary-list__key{margin-bottom:5px;font-weight:700}@media (min-width:40.0625em){.govuk-summary-list__key{width:30%}}@media (max-width:40.0525em){.govuk-summary-list__value{margin-bottom:15px}}.govuk-summary-list__value>p{margin-bottom:10px}.govuk-summary-list__value>:last-child{margin-bottom:0}.govuk-summary-list__actions-list-item .govuk-link:focus{isolation:isolate}.govuk-summary-list--no-border .govuk-summary-list__row{border:0}@media (min-width:40.0625em){.govuk-summary-list--no-border .govuk-summary-list__actions,.govuk-summary-list--no-border .govuk-summary-list__key,.govuk-summary-list--no-border .govuk-summary-list__value{padding-bottom:11px}}.govuk-summary-list__row--no-border{border:0}@media (min-width:40.0625em){.govuk-summary-list__row--no-border .govuk-summary-list__actions,.govuk-summary-list__row--no-border .govuk-summary-list__key,.govuk-summary-list__row--no-border .govuk-summary-list__value{padding-bottom:11px}}.govuk-summary-card__content .govuk-summary-list{margin-bottom:0}.govuk-summary-card__content .govuk-summary-list__row:last-of-type{margin-bottom:0;border-bottom:none}.govuk-warning-text{font-family:arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;font-size:1rem;line-height:1.25;margin-bottom:20px;font-weight:700;position:relative;padding:10px 0}@media print{.govuk-warning-text{font-family:sans-serif}}@media (min-width:40.0625em){.govuk-warning-text{font-size:1.1875rem;line-height:1.3157894737}}@media print{.govuk-warning-text{font-size:14pt;line-height:1.15}}@media (min-width:40.0625em){.govuk-warning-text{margin-bottom:30px}}.govuk-warning-text__icon{box-sizing:border-box;display:inline-block;position:absolute;left:0;min-width:35px;min-height:35px;margin-top:-7px;border:3px solid #0b0c0c;border-radius:50%;color:#fff;background:#0b0c0c;font-size:30px;line-height:29px;text-align:center;-webkit-user-select:none;-ms-user-select:none;user-select:none;forced-color-adjust:none}@media (min-width:40.0625em){.govuk-warning-text__icon{margin-top:-5px}}@media screen and (forced-colors:active){.govuk-warning-text__icon{border-color:windowText;color:windowText;background:transparent}}.govuk-warning-text__text{color:#0b0c0c;display:block;padding-left:45px;font-weight:inherit}@media print{.govuk-warning-text__text{color:#000}}.govuk-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;margin:0!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;-webkit-clip-path:inset(50%)!important;clip-path:inset(50%)!important;border:0!important;white-space:nowrap!important;-webkit-user-select:none;-ms-user-select:none;user-select:none}.govuk-visually-hidden:after,.govuk-visually-hidden:before{content:" "}@media print{.govuk-\!-display-none-print{display:none!important}}.govuk-\!-margin-bottom-0{margin-bottom:0!important}.govuk-\!-margin-bottom-1{margin-bottom:5px!important}.govuk-\!-margin-bottom-2{margin-bottom:10px!important}.govuk-\!-margin-bottom-3{margin-bottom:15px!important}.govuk-\!-margin-bottom-4{margin-bottom:15px!important}@media (min-width:40.0625em){.govuk-\!-margin-bottom-4{margin-bottom:20px!important}}.govuk-\!-margin-bottom-5{margin-bottom:15px!important}@media (min-width:40.0625em){.govuk-\!-margin-bottom-5{margin-bottom:25px!important}}.govuk-\!-margin-bottom-6{margin-bottom:20px!important}@media (min-width:40.0625em){.govuk-\!-margin-bottom-6{margin-bottom:30px!important}}.govuk-\!-margin-bottom-7{margin-bottom:25px!important}@media (min-width:40.0625em){.govuk-\!-margin-bottom-7{margin-bottom:40px!important}}.govuk-\!-margin-bottom-8{margin-bottom:30px!important}@media (min-width:40.0625em){.govuk-\!-margin-bottom-8{margin-bottom:50px!important}}.govuk-\!-margin-bottom-9{margin-bottom:40px!important}@media (min-width:40.0625em){.govuk-\!-margin-bottom-9{margin-bottom:60px!important}}.govuk-\!-padding-top-0{padding-top:0!important}.govuk-\!-padding-top-1{padding-top:5px!important}.govuk-\!-padding-top-2{padding-top:10px!important}.govuk-\!-padding-top-3{padding-top:15px!important}.govuk-\!-padding-top-4{padding-top:15px!important}@media (min-width:40.0625em){.govuk-\!-padding-top-4{padding-top:20px!important}}.govuk-\!-padding-top-5{padding-top:15px!important}@media (min-width:40.0625em){.govuk-\!-padding-top-5{padding-top:25px!important}}.govuk-\!-padding-top-6{padding-top:20px!important}@media (min-width:40.0625em){.govuk-\!-padding-top-6{padding-top:30px!important}}.govuk-\!-padding-top-7{padding-top:25px!important}@media (min-width:40.0625em){.govuk-\!-padding-top-7{padding-top:40px!important}}.govuk-\!-padding-top-8{padding-top:30px!important}@media (min-width:40.0625em){.govuk-\!-padding-top-8{padding-top:50px!important}}.govuk-\!-padding-top-9{padding-top:40px!important}@media (min-width:40.0625em){.govuk-\!-padding-top-9{padding-top:60px!important}}.govuk-\!-static-margin-bottom-0{margin-bottom:0!important}.govuk-\!-static-margin-bottom-1{margin-bottom:5px!important}.govuk-\!-static-margin-bottom-2{margin-bottom:10px!important}.govuk-\!-static-margin-bottom-3{margin-bottom:15px!important}.govuk-\!-static-margin-bottom-4{margin-bottom:20px!important}.govuk-\!-static-margin-bottom-5{margin-bottom:25px!important}.govuk-\!-static-margin-bottom-6{margin-bottom:30px!important}.govuk-\!-static-margin-bottom-7{margin-bottom:40px!important}.govuk-\!-static-margin-bottom-8{margin-bottom:50px!important}.govuk-\!-static-margin-bottom-9{margin-bottom:60px!important}.govuk-\!-static-padding-top-0{padding-top:0!important}.govuk-\!-static-padding-top-1{padding-top:5px!important}.govuk-\!-static-padding-top-2{padding-top:10px!important}.govuk-\!-static-padding-top-3{padding-top:15px!important}.govuk-\!-static-padding-top-4{padding-top:20px!important}.govuk-\!-static-padding-top-5{padding-top:25px!important}.govuk-\!-static-padding-top-6{padding-top:30px!important}.govuk-\!-static-padding-top-7{padding-top:40px!important}.govuk-\!-static-padding-top-8{padding-top:50px!important}.govuk-\!-static-padding-top-9{padding-top:60px!important}
+[hidden]{display:none!important}
+body,html{margin:0;background:white;color:#0b0c0c;font-family:Arial,Helvetica,sans-serif}
+body{min-height:100vh;display:flex;flex-direction:column}
+body>div[data-page]{flex:1 0 auto}
+main h1:focus{outline:none}
+#offline{background:#1d70b8;color:#1d70b8;border-bottom:5px solid #1d70b8}
+.top,.dbActions,footer>div{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.top{padding:14px 0 10px}
+.practice{font-weight:700;background:#1d70b8;color:#FFFFFF;text-transform:uppercase;letter-spacing:1.1px;font-size:35px;padding:6px 5px}
+#service{font-size:22px}
+.note{font-size:16px;line-height:1.35;padding-bottom:12px}
+#manage,.textBtn{background:none;font:inherit;color:inherit;border:0;padding:4px 0;text-underline-offset:3px;text-decoration:underline;cursor:pointer}
+#manage{margin-left:auto;display:flex;align-items:center;gap:8px}
+#manage:before{content:"";display:inline-block;width:8px;height:8px;border:2px solid currentColor;border-radius:100%}
+#manage.connected:before{background:#81e7ba;border-color:#81e7ba}
+#manage:focus,.textBtn:focus{background:#ffdd00;color:black;outline:3px solid #ffdd00;box-shadow:0 5px #0b0c0c}
+#dbOptions{background:#eff6f5;padding:22px 0 14px;border-bottom:1px solid #c8d6d6}
+#dbOptions p,#dbOptions h2{margin:0 0 12px}
+#dbOptions .format{font-family:monospace;overflow-wrap:anywhere}
+#dbOptions .govuk-button{margin:0}
+#dbOptions .dbActions{margin-bottom:15px}
+.textBtn{font-size:17px;color:#124e80}
+#inlineDb{margin:-5px 0 24px;line-height:1.4}
+#dbNote{display:block;color:#464f54;overflow-wrap:anywhere}
+#message:not([hidden]){border-left:5px solid #b42525;font:bold 19px/1.4 Arial,sans-serif;margin-top:20px;padding:9px 16px;box-sizing:border-box;overflow-wrap:anywhere}
+#message:focus{outline:3px solid #ffdd00}
+#message a{font-weight:400}
+#message.info{border-color:#1d70b8}
+.gem-c-govspeak,.gem-c-govspeak p,main p:not([class]),main aside p{font-size:19px;line-height:1.3158}
+.gem-c-govspeak p,main p:not([class]),.gem-c-govspeak ul,.gem-c-govspeak ol{margin:0 0 20px}
+.gem-c-govspeak ul,.gem-c-govspeak ol{padding-left:22px}
+.gem-c-govspeak li{margin-bottom:5px}
+.gem-c-govspeak li p{margin-bottom:5px}
+.gem-c-govspeak h2,main aside h2{font-size:24px;line-height:1.25;margin:35px 0 20px}
+main aside h2{margin-top:0}
+.gem-c-govspeak h3{font-size:19px;margin:30px 0 15px}
+.gem-c-govspeak abbr{cursor:inherit;text-decoration:none}
+.application-notice,.address{border-left:5px solid #b1b4b6;padding:1px 0 1px 15px;margin:25px 0}
+.application-notice p:last-child,.address p:last-child{margin-bottom:0}
+.help-notice{font-weight:bold;border-color:#1d70b8}
+a:not(.govuk-button):not(.govuk-back-link):not(.govuk-breadcrumbs__link){color:#1d70b8;text-decoration:underline;text-underline-offset:3px}
+a:not(.govuk-button):hover{color:#003078;text-decoration-thickness:3px}
+a:not(.govuk-button):focus{color:#0b0c0c;background:#ffdd00;text-decoration:none;outline:3px solid #ffdd00;box-shadow:0 5px #0b0c0c}
+.page-title__heading{max-width:80%}
+.gem-c-related-navigation{border-top:2px solid #1d70b8;margin-top:0}
+.gem-c-related-navigation h2{font-size:19px;margin:16px 0 12px;line-height:1.3}
+.gem-c-related-navigation ul{list-style:none;margin:0;padding:0}
+.gem-c-related-navigation li{font-size:16px;line-height:1.32;margin:0 0 13px;padding:0}
+.gem-c-contextual-footer{margin:30px 0}
+.gem-c-contextual-footer a{font-weight:bold}
+.gem-c-radio__heading-text,.gem-c-radio__heading-text *{margin-bottom:0}
+.gem-c-button--bottom-margin{margin-bottom:10px}
+.app-main-class{padding-top:24px}
+.uppercase{text-transform:uppercase}
+main aside dl{margin-bottom:25px}
+main aside dt.govuk-summary-list__key,main aside dd.govuk-summary-list__value{width:100%;display:block;box-sizing:border-box;padding-right:0;overflow-wrap:anywhere}
+main aside .govuk-summary-list__row{display:block}
+main aside .govuk-summary-list__row--no-border dt{padding-bottom:4px}
+.reg-mark{display:inline-block;font:bold 22px/1.2 Arial,sans-serif;background:#ffd42a;letter-spacing:.8px;border:1px solid black;border-radius:3px;color:#101010;padding:3px 8px}
+main aside .govuk-warning-text__text{font-size:16px;line-height:1.32}
+.govuk-legend{font-weight:bold;font-size:36px;margin:0 0 20px;padding:0;line-height:1.12}
+.govuk-details__text p:last-child{margin:0}
+[aria-invalid="true"]:not([type=radio]){border-color:#d4351c}
+footer{margin-top:26px;background:#f3f2f1;border-top:1px solid #b1b4b6;color:#41474a}
+footer>div{padding:24px 0;justify-content:space-between;font-size:16px}
+@media(min-width:40.0625em){.govuk-summary-list__key{width:45%}.govuk-summary-list__actions{width:18%}}
+@media(max-width:40.0624em){
+ .page-title__heading{max-width:none}.top{gap:8px}.practice{box-sizing:border-box;max-width:100%;line-height:1.2;overflow-wrap:anywhere;letter-spacing:.7px;padding:.15em .2em}#service{font-size:35px;order:3;flex-basis:100%}
+ .note,#manage{font-size:14px}.govuk-legend{font-size:24px}
+ .gem-c-govspeak,.gem-c-govspeak p,main p:not([class]),main aside p,.gem-c-govspeak h3{font-size:16px}
+ .gem-c-govspeak h2,main aside h2{font-size:19px;margin-top:24px}
+ .gem-c-govspeak p,main p:not([class]),.gem-c-govspeak ul,.gem-c-govspeak ol{margin-bottom:15px}
+ .govuk-warning-text__text{overflow-wrap:anywhere}
+ .gem-c-breadcrumbs{overflow-wrap:anywhere}
+ .gem-c-related-navigation{margin-top:15px}
+ #message:not([hidden]){font-size:16px}
+}
+@media print{#dbOptions,#manage,footer a,#inlineDb,.govuk-button,.govuk-back-link{display:none!important}#offline,.practice{background:white;color:black}}
+@media(min-width:1020px){body>.govuk-width-container:not([hidden]){width:960px}}
+main aside .govuk-summary-list__row:first-child dt{padding-top:2px}
+main aside .govuk-summary-list__row--no-border .govuk-summary-list__key{border-bottom:0}
+@media(min-width:40.0625em){.app-main-class .govuk-fieldset__legend--l{font-size:36px;line-height:1.12}}
+#inlineDb{display:none!important}
+
+/* Small screens and local viewers. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh}
+#dbOptions p,.govuk-summary-list__value,.govuk-summary-list__key,aside dd,aside dt{overflow-wrap:anywhere}
+#dbOptions .dbActions{row-gap:12px}
+#dbOptions .dbActions button{min-height:44px}
+button,input,label,summary,.govuk-button{-webkit-tap-highlight-color:rgba(0,0,0,.08);touch-action:manipulation}
+input[type=text],input[type=email]{min-width:0;max-width:100%;font-size:max(16px,1.1875rem)}
+@media(max-width:40.0624em){
+ body>div,body>header,body>footer,.govuk-grid-column-two-thirds,.govuk-grid-column-one-third{min-width:0}
+ input[type=text],input[type=email]{font-size:16px}
+ .govuk-radios__label,.govuk-label,.govuk-warning-text__text,.govuk-fieldset__heading,main p,.govuk-heading-l,.govuk-heading-xl{overflow-wrap:break-word}
+ .govuk-radios__item{display:flex;min-height:44px}
+ .govuk-radios__label{box-sizing:border-box;max-width:100%}
+ .govuk-radios__conditional input{max-width:100%}
+ #manage{min-height:40px}
+ #dbOptions .dbActions .textBtn{padding:7px 0}
+ .govuk-heading-l,.govuk-fieldset__legend--l{overflow-wrap:break-word}
+ footer>div{padding-bottom:max(24px,env(safe-area-inset-bottom))}
+}
+@media(max-width:350px){.top{gap:5px}.practice{letter-spacing:.5px}#manage{font-size:35px;gap:5px}}
+@media(min-width:40.0625em) and (max-width:55em){
+ aside dt,aside dd,main aside .govuk-warning-text__text,.govuk-radios__label,.govuk-label{overflow-wrap:anywhere}
+ main aside dl .govuk-summary-list__row,main aside dl .govuk-summary-list__row dt,main aside dl .govuk-summary-list__row dd{width:100%;display:block;box-sizing:border-box}
+}
+.closed-script{margin-top:18px;padding:12px 0;font-size:17px;line-height:1.4}
+
+#dbOptions{line-height:1.35}
+#dbOptions [hidden]{display:none!important}
+#dbStatus{font-weight:700;overflow-wrap:anywhere}
+#dbOptions .pathLine{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:15px}
+#sourcePath{flex:1 1 220px;max-width:480px;font-size:17px;min-height:42px;min-width:0}
+#linkPath{flex:none}
+#dbOptions #linkResult{border-left:4px solid #087b68;padding:6px 10px;color:#0b0c0c;background:#fff;overflow-wrap:anywhere}
+#dbOptions #linkResult.problem{border-left-color:#b42525}
+#dbOptions .dbActions{gap:10px 18px}
+#remember,#dbStatus,#sourceHint{max-width:67ch}
+#dbOptions .format{border-top:1px solid #c8d6d6;padding-top:12px;line-height:1.32}
+@media(max-width:40.0624em){#linkPath,#sourcePath{width:100%;max-width:none}#dbOptions .textBtn{min-height:42px;padding:0}}
+#keeper-address{display:block;height:auto;min-height:6em;max-width:100%;resize:vertical;overflow-wrap:anywhere}
+@media(max-width:40.0624em){#keeper-address{font-size:16px}}
+
+/* Half the original header spacing. Keep the main page margins unchanged. */
+#offline .top{padding:7px 0 5px}
+#offline .note{padding-bottom:6px}
+#offline>.govuk-width-container{margin-left:7.5px;margin-right:7.5px;margin-left:calc(7.5px + env(safe-area-inset-left,0px));margin-right:calc(7.5px + env(safe-area-inset-right,0px))}
+@media(min-width:40.0625em){
+ #offline>.govuk-width-container{margin-left:15px;margin-right:15px;margin-left:max(15px,calc(7.5px + env(safe-area-inset-left,0px)));margin-right:max(15px,calc(7.5px + env(safe-area-inset-right,0px)))}
+}
+@media(min-width:1020px){
+ #offline>.govuk-width-container{max-width:none;margin-left:calc(25% - 240px);margin-right:calc(25% - 240px)}
+}
+@media(max-width:40.0624em){
+ /* The service label and file button text already blend into the blue background.
+    Keep their accessible names but stop reserving extra lines for them. */
+ #offline #service{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ #offline #manage{flex:0 0 44px;min-height:44px;min-width:0;overflow:hidden;white-space:nowrap;gap:18px;text-indent:48px;padding-left:16px;box-sizing:border-box;font-size:14px}
+ #offline #manage:before{flex:none;border-color:white}
+}
+#offline{border-bottom-width:2.5px}
+/* Use the existing page grid and summary-list typography. */
+#practice-end .practice-done{text-align:center;background:#0b5945;color:white;padding:24px;margin-bottom:26px;overflow-wrap:anywhere;break-inside:avoid}
+#practice-end .practice-done .govuk-heading-l,#practice-end .practice-done .govuk-body{color:inherit;margin:0 0 12px}
+#practice-end .practice-done .practice-tag{font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.25;margin-bottom:2px}
+#practice-end #practice-thanks{display:flex;justify-content:center;align-items:center;gap:.24em;padding-top:0;font-size:2.25rem;line-height:1.12}
+#practice-thanks .practice-tick{display:block;flex:none;width:.84em;height:.84em}
+@media(min-width:40.0625em){#practice-end #practice-thanks{font-size:2.875rem}}
+@media(max-width:319px){#practice-end #practice-thanks{font-size:2rem}}
+#practice-end .practice-done .practice-ref{margin:16px 0 0;padding-top:12px;border-top:1px solid #85bba9}
+#practice-end .practice-ref strong,#practice-end time{font-variant-numeric:tabular-nums}
+#practice-end .practice-ref span{display:block;margin-bottom:5px}
+#practice-end .practice-ref span:last-child{margin:0}
+#practice-end .govuk-summary-list__value{overflow-wrap:anywhere;white-space:pre-wrap}
+#practice-end .govuk-summary-list__key{overflow-wrap:anywhere}
+#practice-end:not([hidden])+footer [data-step="0"]{display:none}
+@media(max-width:40.0624em){
+ #practice-end .practice-done{padding:16px;margin-bottom:20px}
+ #practice-end .practice-ref strong{display:block}
+}
+@media print{
+ #practice-end .practice-done{background:white;color:black;border:2px solid black}
+ #practice-end .practice-done *{color:black!important}
+}
+</style>
+</head>
+<body class="govuk-template__body js-enabled govuk-frontend-supported">
+<header id="offline">
+<div class="govuk-width-container top">
+ <span class="practice">GOV.UK</span>
+ <b id="service">Vehicle sale</b>
+ <button id="manage" title="Vehicle file" type="button" aria-expanded="false" aria-controls="dbOptions" class="connected">Vehicle file (2)</button>
+</div>
+<div class="govuk-width-container note"></div>
+</header>
+<div id="dbOptions" hidden=""><div class="govuk-width-container">
+ <h2 class="govuk-heading-m"></h2>
+ <p id="dbStatus" class="govuk-body" role="status">vehicles.txt · 2 vehicles</p>
+ <p id="sourceHint" class="govuk-body">The page reads the linked file at each lookup. Edit the original text file and save it before pressing Continue.</p>
+ <div id="folderSettings" hidden="">
+  <label class="govuk-label" for="sourcePath"><strong>File location</strong></label>
+  <p id="pathHint" class="govuk-body-s">Use just the file name, or a subfolder such as <code>data/vehicles.txt</code>.</p>
+  <div class="pathLine">
+   <input id="sourcePath" type="text" class="govuk-input" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="600" value="vehicles.txt" aria-describedby="pathHint">
+   <button class="govuk-button" type="button" id="linkPath">Save location</button>
+  </div>
+ </div>
+ <p class="govuk-body" id="linkResult" hidden="" role="status"></p>
+ <div class="dbActions">
+  <button type="button" id="allow" class="govuk-button" hidden="">Allow access</button>
+  <button type="button" class="textBtn" id="chooseDevice" data-db="select">Choose text file</button>
+  <button type="button" class="textBtn" id="forget">Forget file</button>
+  <button class="textBtn" type="button" id="close">Close</button>
+ </div>
+ <p class="govuk-body-s" id="remember">File link saved. Your browser may ask you to confirm read access when you reopen this page.</p>
+ <p class="govuk-body-s format">Registration | 11-digit V5C reference | Make | Model | Colour</p>
+</div></div>
+<input type="file" id="picker" hidden="">
+<noscript><p class="govuk-width-container closed-script">This is a static preview. Open the folder in an offline HTML viewer that runs JavaScript, then open index.html.</p></noscript>
+<div class="govuk-width-container" id="message" hidden="" tabindex="-1" role="alert"></div>
+<div data-page="0" class="govuk-width-container"><nav class="gem-c-breadcrumbs govuk-breadcrumbs govuk-!-display-none-print govuk-breadcrumbs--collapse-on-mobile">
+  <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#step-0" data-step="0">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Driving and transport</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Buy, sell or scrap a vehicle</a>
+        </li>
+  </ol>
+</nav>
+<main id="main0" class="govuk-main-wrapper">
+      <span></span>
+
+        <div class="page-title">
+
+  <div class="page-title__column page-title__heading">
+    
+<div class="gem-c-heading govuk-!-margin-bottom-6">
+
+  <h1 class="gem-c-heading__text govuk-heading-xl" tabindex="-1">
+    Tell DVLA you've sold, transferred or bought a vehicle
+</h1></div>
+  </div>
+
+  <div class="page-title__column page-title__content">
+
+
+
+  </div>
+
+  <div class="page-title__column page-title__sidebar">
+
+
+  </div>
+</div>
+
+
+
+      <div class="govuk-grid-row gem-print-columns-none">
+          <div class="govuk-grid-column-two-thirds">
+                        <div class="gem-c-govspeak govuk-!-margin-bottom-0">
+    
+    <p>Tell DVLA when you no longer own a vehicle, or you buy a vehicle as either a registered keeper or motor trader.</p>
+
+<div role="note" class="application-notice info-notice">
+  <p>This page is also available <a href="#" data-reference="">in Welsh (Cymraeg)</a>.</p>
+</div>
+
+<p>Use this service to:</p>
+
+<ul>
+  <li>change the registered keeper of a vehicle</li>
+  <li>send a log book to the new keeper&nbsp;</li>
+</ul>
+
+<p>After you tell DVLA, your vehicle tax will be cancelled. You’ll&nbsp;<a href="#" data-reference="">get a refund</a>&nbsp;for any full months of remaining vehicle tax.</p>
+
+<p>You cannot use this service if:</p>
+
+<ul>
+  <li>you’ve already sent your log book (V5C) by post</li>
+  <li>you do not have a log book</li>
+</ul>
+
+<h2>If you do not have a log book</h2>
+
+<p>You need to <a href="#" data-reference="">apply for a vehicle registration certificate (form V62)</a> if you have bought a vehicle without a log book.</p>
+
+<p>If you have sold or transferred a vehicle without a log book, you must write to DVLA with:</p>
+
+<ul>
+  <li>
+    <p>your name and address</p>
+  </li>
+  <li>
+    <p>the vehicle registration number</p>
+  </li>
+  <li>
+    <p>the make and model</p>
+  </li>
+  <li>
+    <p>the exact date of sale</p>
+  </li>
+  <li>
+    <p>the name and address of the new keeper or motor trader</p>
+  </li>
+</ul>
+
+<div class="address"><div class="adr org fn"><p>
+DVLA<br>Swansea<br>SA99 1BA
+</p></div></div>
+
+<p>Make sure you pay the correct postage.</p>
+
+<h2>Tell DVLA online</h2>
+
+<p>This service is available from:</p>
+
+<ul>
+  <li>Monday to Friday, 7am to 9pm</li>
+  <li>Saturday and Sunday, 7am to 8pm</li>
+</ul>
+
+<div role="note" class="application-notice help-notice">
+<p>You must <a href="#" data-reference="">tax a vehicle you’ve bought</a> before you drive it, or <a href="#" data-reference="">declare it off the road (a SORN)</a>. The tax is not transferred to you when you buy the vehicle.</p>
+</div>
+
+
+</div>
+  
+
+  <a class="gem-c-button govuk-button govuk-button--start govuk-!-margin-bottom-9" role="button" href="#step-1" data-step="1">  <span>
+    Start now
+  </span>
+  <svg class="govuk-button__start-icon govuk-!-display-none-print" width="17.5" height="19" focusable="false" aria-hidden="true" viewBox="0 0 33 40">
+    <path fill="currentColor" d="M0 0h13l20 20-20 20H0l20-20z"></path>
+  </svg>
+</a>
+
+
+
+
+          </div>
+
+          <div class="govuk-grid-column-one-third">
+                        
+<div class="gem-c-contextual-sidebar govuk-!-display-none-print">
+
+      <div class="gem-c-related-navigation govuk-!-display-none-print">
+      <h2 class="gem-c-related-navigation__main-heading">
+        Related content
+      </h2>
+
+
+
+      <nav class="gem-c-related-navigation__nav-section">
+
+
+  <ul class="gem-c-related-navigation__link-list">
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">Scrapping your vehicle and insurance write-offs</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">Vehicle registration</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">Telling DVLA after someone dies</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">What to do if your vehicle has been stolen</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">Check the MOT history of a vehicle</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--inline gem-c-related-navigation__section-link--other" href="#" data-reference="">Driver and vehicles account: sign in or set up</a></li>
+
+  </ul>
+</nav>
+
+</div>
+
+
+</div>
+
+
+          </div>
+      </div>
+
+        <div class="govuk-grid-row gem-print-columns-none">
+          <div class="govuk-grid-column-two-thirds">
+                      
+  <div class="gem-c-contextual-footer govuk-!-display-none-print">
+      <div class="gem-c-related-navigation govuk-!-display-none-print">
+
+
+
+      <nav class="gem-c-related-navigation__nav-section">
+
+    <h2 class="gem-c-related-navigation__sub-heading gem-c-related-navigation__sub-heading--footer">Explore the topic</h2>
+
+  <ul class="gem-c-related-navigation__link-list">
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--footer" href="#" data-reference="">Buy, sell or scrap a vehicle</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--footer" href="#" data-reference="">Number plates, vehicle registration and log books</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--footer" href="#" data-reference="">Transport and driving businesses</a></li>
+
+  </ul>
+</nav>
+
+</div>
+</div>
+
+
+          </div>
+        </div>
+    </main>
+    
+  </div>
+<div data-page="1" hidden="" class="govuk-width-container"><nav class="gem-c-breadcrumbs govuk-breadcrumbs govuk-!-display-none-print govuk-breadcrumbs--collapse-on-mobile">
+  <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#step-0" data-step="0">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Driving and transport</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Buy, sell or scrap a vehicle</a>
+        </li>
+  </ol>
+</nav>
+<main id="main1" class="govuk-main-wrapper">
+      <span></span>
+
+      
+
+      <div class="govuk-grid-row gem-print-columns-none">
+          <div class="govuk-grid-column-two-thirds">
+                        <section class="simple-smart-answer__question-and-outcome">
+      
+
+
+<form novalidate="" autocomplete="off">
+  
+  <div class="govuk-form-group govuk-!-margin-bottom-6">
+  <fieldset class="govuk-fieldset">
+      <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+        <span class="govuk-caption-l">Tell DVLA you've sold, transferred or bought a vehicle</span>
+        <h1 class="govuk-fieldset__heading gem-c-radio__heading-text" tabindex="-1">1. Are you a motor trader?</h1>
+</legend>      <div class="govuk-body"><div class="gem-c-govspeak govuk-!-margin-bottom-0">
+    <p>A motor trader can be any of the following:</p>
+
+<ul>
+  <li>motor dealer</li>
+  <li>motor auctioneer</li>
+  <li>salvage dealer</li>
+  <li>finance or insurance company</li>
+  <li>fleet operator</li>
+  <li>car buying service</li>
+</ul>
+
+</div></div>
+
+
+
+    <div class="govuk-radios">
+          <div class="gem-c-radio govuk-radios__item">
+            <input type="radio" name="response" id="radio-2d532dc4-0" value="yes" class="govuk-radios__input" autocomplete="off">
+            
+  <label for="radio-2d532dc4-0" class="gem-c-label govuk-label govuk-radios__label">Yes</label>
+
+
+</div>
+
+          <div class="gem-c-radio govuk-radios__item">
+            <input type="radio" name="response" id="radio-2d532dc4-1" value="no" class="govuk-radios__input" autocomplete="off">
+            
+  <label for="radio-2d532dc4-1" class="gem-c-label govuk-label govuk-radios__label">No</label>
+
+
+</div>
+
+</div>
+</fieldset></div>
+
+  
+
+
+
+  
+
+  <button class="gem-c-button govuk-button gem-c-button--bottom-margin" type="submit">Next step</button>
+
+
+</form>
+  </section>
+
+
+
+          </div>
+
+      </div>
+
+    </main>
+    
+  </div>
+<div data-page="2" hidden="" class="govuk-width-container"><nav class="gem-c-breadcrumbs govuk-breadcrumbs govuk-!-display-none-print govuk-breadcrumbs--collapse-on-mobile">
+  <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#step-0" data-step="0">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Driving and transport</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Buy, sell or scrap a vehicle</a>
+        </li>
+  </ol>
+</nav>
+<main id="main2" class="govuk-main-wrapper">
+      <span></span>
+
+      
+
+      <div class="govuk-grid-row gem-print-columns-none">
+          <div class="govuk-grid-column-two-thirds">
+                        <section class="simple-smart-answer__question-and-outcome">
+      
+
+
+<form novalidate="" autocomplete="off">
+  
+  <div class="govuk-form-group govuk-!-margin-bottom-6">
+  <fieldset class="govuk-fieldset">
+      <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+        <span class="govuk-caption-l">Tell DVLA you've sold, transferred or bought a vehicle</span>
+        <h1 class="govuk-fieldset__heading gem-c-radio__heading-text" tabindex="-1">2. What have you done with your vehicle?</h1>
+</legend>
+
+
+    <div class="govuk-radios">
+          <div class="gem-c-radio govuk-radios__item">
+            <input type="radio" name="response" id="radio-b94f16f2-0" value="sold-it" class="govuk-radios__input" autocomplete="off">
+            
+  <label for="radio-b94f16f2-0" class="gem-c-label govuk-label govuk-radios__label">Sold it</label>
+
+
+</div>
+
+          <div class="gem-c-radio govuk-radios__item">
+            <input type="radio" name="response" id="radio-b94f16f2-1" value="put-it-into-someone-else-s-name-including-transferring-it-to-a-family-member-or-friend" class="govuk-radios__input" autocomplete="off">
+            
+  <label for="radio-b94f16f2-1" class="gem-c-label govuk-label govuk-radios__label">Put it into someone else's name, including transferring it to a family member or friend</label>
+
+
+</div>
+
+          <div class="gem-c-radio govuk-radios__item">
+            <input type="radio" name="response" id="radio-b94f16f2-2" value="scrapped-it-or-it-s-been-written-off" class="govuk-radios__input" autocomplete="off">
+            
+  <label for="radio-b94f16f2-2" class="gem-c-label govuk-label govuk-radios__label">Scrapped it or it’s been written off</label>
+
+
+</div>
+
+          <div class="gem-c-radio govuk-radios__item">
+            <input type="radio" name="response" id="radio-b94f16f2-3" value="bought-it" class="govuk-radios__input" autocomplete="off">
+            
+  <label for="radio-b94f16f2-3" class="gem-c-label govuk-label govuk-radios__label">Bought it</label>
+
+
+</div>
+
+</div>
+</fieldset></div>
+
+  
+
+
+
+  
+
+  <button class="gem-c-button govuk-button gem-c-button--bottom-margin" type="submit">Next step</button>
+
+
+</form>
+  </section>
+
+    <section class="govuk-!-padding-top-6">
+      
+<div class="gem-c-heading govuk-!-margin-bottom-4">
+
+  <h2 class="gem-c-heading__text govuk-heading-m">
+    Your answers
+</h2></div>
+
+      <p class="govuk-body">
+        <a class="govuk-link" href="#step-0" data-step="0">Start again</a>
+      </p>
+
+        <div class="gem-c-summary-list">
+
+      <dl class="govuk-summary-list">
+          <div class="govuk-summary-list__row">
+
+            <dt class="govuk-summary-list__key">1. Are you a motor trader?</dt>
+            <dd class="govuk-summary-list__value">No</dd>
+
+
+
+              <dd class="govuk-summary-list__actions">
+                                <a class="govuk-link" href="#step-1" data-step="1">
+                  Change
+                  <span class="govuk-visually-hidden"> 1. Are you a motor trader?</span></a>
+                
+</dd></div></dl>
+    
+</div>
+    </section>
+
+
+          </div>
+
+      </div>
+
+    </main>
+    
+  </div>
+<div data-page="3" hidden="" class="govuk-width-container"><nav class="gem-c-breadcrumbs govuk-breadcrumbs govuk-!-display-none-print govuk-breadcrumbs--collapse-on-mobile">
+  <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#step-0" data-step="0">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Driving and transport</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Buy, sell or scrap a vehicle</a>
+        </li>
+  </ol>
+</nav>
+<main id="main3" class="govuk-main-wrapper">
+      <span></span>
+
+      
+
+      <div class="govuk-grid-row gem-print-columns-none">
+          <div class="govuk-grid-column-two-thirds">
+                        <section class="simple-smart-answer__question-and-outcome">
+      
+
+
+<form novalidate="" autocomplete="off">
+  
+  <div class="govuk-form-group govuk-!-margin-bottom-6">
+  <fieldset class="govuk-fieldset">
+      <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+        <span class="govuk-caption-l">Tell DVLA you've sold, transferred or bought a vehicle</span>
+        <h1 class="govuk-fieldset__heading gem-c-radio__heading-text" tabindex="-1">3. Did you sell the vehicle privately, or to a motor trader?</h1>
+</legend>      <div class="govuk-body"><div class="gem-c-govspeak govuk-!-margin-bottom-0">
+    <p>A motor trader can be any of the following:</p>
+
+<ul>
+  <li>motor dealer</li>
+  <li>car buying service</li>
+  <li>motor auctioneer</li>
+  <li>salvage dealer</li>
+  <li>finance or insurance company</li>
+  <li>fleet operator</li>
+</ul>
+
+
+</div></div>
+
+
+
+    <div class="govuk-radios">
+          <div class="gem-c-radio govuk-radios__item">
+            <input type="radio" name="response" id="radio-d42e8e6d-0" value="sold-it-to-a-motor-trader" class="govuk-radios__input" autocomplete="off">
+            
+  <label for="radio-d42e8e6d-0" class="gem-c-label govuk-label govuk-radios__label">Sold it to a motor trader</label>
+
+
+</div>
+
+          <div class="gem-c-radio govuk-radios__item">
+            <input type="radio" name="response" id="radio-d42e8e6d-1" value="sold-it-privately-to-a-person-or-business" class="govuk-radios__input" autocomplete="off">
+            
+  <label for="radio-d42e8e6d-1" class="gem-c-label govuk-label govuk-radios__label">Sold it privately to a person or business</label>
+
+
+</div>
+
+</div>
+</fieldset></div>
+
+  
+
+
+
+  
+
+  <button class="gem-c-button govuk-button gem-c-button--bottom-margin" type="submit">Next step</button>
+
+
+</form>
+  </section>
+
+    <section class="govuk-!-padding-top-6">
+      
+<div class="gem-c-heading govuk-!-margin-bottom-4">
+
+  <h2 class="gem-c-heading__text govuk-heading-m">
+    Your answers
+</h2></div>
+
+      <p class="govuk-body">
+        <a class="govuk-link" href="#step-0" data-step="0">Start again</a>
+      </p>
+
+        <div class="gem-c-summary-list">
+
+      <dl class="govuk-summary-list">
+          <div class="govuk-summary-list__row">
+
+            <dt class="govuk-summary-list__key">1. Are you a motor trader?</dt>
+            <dd class="govuk-summary-list__value">No</dd>
+
+
+
+              <dd class="govuk-summary-list__actions">
+                                <a class="govuk-link" href="#step-1" data-step="1">
+                  Change
+                  <span class="govuk-visually-hidden"> 1. Are you a motor trader?</span></a>
+                
+</dd></div>          <div class="govuk-summary-list__row">
+
+            <dt class="govuk-summary-list__key">2. What have you done with your vehicle?</dt>
+            <dd class="govuk-summary-list__value">Sold it</dd>
+
+
+
+              <dd class="govuk-summary-list__actions">
+                                <a class="govuk-link" href="#step-2" data-step="2">
+                  Change
+                  <span class="govuk-visually-hidden"> 2. What have you done with your vehicle?</span></a>
+                
+</dd></div></dl>
+    
+</div>
+    </section>
+
+
+          </div>
+
+      </div>
+
+    </main>
+    
+  </div>
+<div data-page="4" hidden="" class="govuk-width-container"><nav class="gem-c-breadcrumbs govuk-breadcrumbs govuk-!-display-none-print govuk-breadcrumbs--collapse-on-mobile">
+  <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#step-0" data-step="0">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Driving and transport</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="#" data-reference="">Buy, sell or scrap a vehicle</a>
+        </li>
+  </ol>
+</nav>
+<main id="main4" class="govuk-main-wrapper">
+      <span></span>
+
+      
+
+      <div class="govuk-grid-row gem-print-columns-none">
+          <div class="govuk-grid-column-two-thirds">
+                        <section class="simple-smart-answer__question-and-outcome">
+      <div>
+  
+<div class="gem-c-heading govuk-!-margin-bottom-4">
+      <span class="govuk-caption-xl gem-c-heading__context">
+    Tell DVLA you've sold, transferred or bought a vehicle
+  </span>
+
+
+  <h1 class="gem-c-heading__text govuk-heading-l" tabindex="-1">
+    Sold your vehicle to a private individual or business
+</h1></div>
+
+    <div class="gem-c-govspeak govuk-!-margin-bottom-0">
+    
+      <p>You need the 11 digit reference number from the latest vehicle log book (V5C).</p>
+
+<ol class="steps">
+  <li>
+    <p>Give the green ‘new keeper’ slip from the log book to the buyer.</p>
+  </li>
+  <li>
+    <p>Tell <abbr title="Driver and Vehicle Licensing Agency">DVLA</abbr> you’ve sold the vehicle using this service.</p>
+  </li>
+  <li>
+    <p>Destroy the rest of the log book.</p>
+  </li>
+</ol>
+
+<div role="note" class="application-notice info-notice">
+  <p>You cannot use this service if the buyer is registering the vehicle abroad. This includes the Channel Islands (Jersey and Guernsey), Isle of Man and Ireland. You need to <a href="#" data-reference="">fill in the ‘permanent export’ section</a> instead.</p>
+</div>
+
+<p><a class="gem-c-button govuk-button govuk-button--start" role="button" href="#step-5" data-step="5"><span> Tell <abbr title="Driver and Vehicle Licensing Agency">DVLA</abbr></span><svg class="govuk-button__start-icon govuk-!-display-none-print" width="17.5" height="19" focusable="false" aria-hidden="true" viewBox="0 0 33 40"><path fill="currentColor" d="M0 0h13l20 20-20 20H0l20-20z"></path></svg></a></p>
+
+<p>You can <a href="#" data-reference="">take the registration number off the vehicle</a> if you want to keep it. You must do this before you tell <abbr title="Driver and Vehicle Licensing Agency">DVLA</abbr> you sold your vehicle.</p>
+
+<h2>What happens next</h2>
+
+<p>Your vehicle tax will be cancelled by <abbr title="Driver and Vehicle Licensing Agency">DVLA</abbr> once you tell them you no longer own your vehicle.</p>
+
+<p>You’ll be sent:</p>
+
+<ul>
+  <li>an email confirmation (if you gave your email address)</li>
+  <li>a letter confirming you’re no longer the keeper of the vehicle</li>
+  <li>a <a href="#" data-reference="">refund cheque</a> for any full months left on your vehicle tax, calculated from the date <abbr title="Driver and Vehicle Licensing Agency">DVLA</abbr> gets your information - if you pay by Direct Debit, it’ll be cancelled automatically</li>
+</ul>
+
+<div role="note" class="application-notice help-notice">
+<p>The buyer must tax the vehicle before driving it, or declare that it’s off the road (a SORN). The tax is not transferred when the vehicle is sold.</p>
+</div>
+
+<p>The new keeper should get:</p>
+
+<ul>
+  <li>an email confirmation (if you gave their email address)</li>
+  <li>a new log book within 5 to 7 working days</li>
+</ul>
+
+<h2>Other ways to apply</h2>
+
+<p>Fill in the log book and post it to <abbr title="Driver and Vehicle Licensing Agency">DVLA</abbr>. Make sure you pay the correct postage.&nbsp;</p>
+
+<div class="address"><div class="adr org fn"><p>
+<abbr title="Driver and Vehicle Licensing Agency">DVLA</abbr><br>Swansea<br>SA99 1BA
+</p></div></div>
+
+<h3>If you do not have a log book</h3>
+
+<p>You must write to&nbsp;<abbr title="Driver and Vehicle Licensing Agency">DVLA</abbr>&nbsp;with:</p>
+
+<ul>
+  <li>your name and address</li>
+  <li>the vehicle registration number</li>
+  <li>the make and model</li>
+  <li>the exact date of sale</li>
+  <li>the name and address of the new keeper</li>
+</ul>
+
+<div role="note" class="application-notice info-notice">
+  <p>Your notification can be rejected if you do not give all the information. This will also affect any vehicle tax refund you’re owed.</p>
+</div>
+
+<div class="address"><div class="adr org fn"><p>
+<abbr title="Driver and Vehicle Licensing Agency">DVLA</abbr><br>Swansea<br>SA99 1BA
+</p></div></div>
+
+<p>Make sure you pay the correct postage.</p>
+
+
+
+</div></div>
+
+  </section>
+
+    <section class="govuk-!-padding-top-6">
+      
+<div class="gem-c-heading govuk-!-margin-bottom-4">
+
+  <h2 class="gem-c-heading__text govuk-heading-m">
+    Your answers
+</h2></div>
+
+      <p class="govuk-body">
+        <a class="govuk-link" href="#step-0" data-step="0">Start again</a>
+      </p>
+
+        <div class="gem-c-summary-list">
+
+      <dl class="govuk-summary-list">
+          <div class="govuk-summary-list__row">
+
+            <dt class="govuk-summary-list__key">1. Are you a motor trader?</dt>
+            <dd class="govuk-summary-list__value">No</dd>
+
+
+
+              <dd class="govuk-summary-list__actions">
+                                <a class="govuk-link" href="#step-1" data-step="1">
+                  Change
+                  <span class="govuk-visually-hidden"> 1. Are you a motor trader?</span></a>
+                
+</dd></div>          <div class="govuk-summary-list__row">
+
+            <dt class="govuk-summary-list__key">2. What have you done with your vehicle?</dt>
+            <dd class="govuk-summary-list__value">Sold it</dd>
+
+
+
+              <dd class="govuk-summary-list__actions">
+                                <a class="govuk-link" href="#step-2" data-step="2">
+                  Change
+                  <span class="govuk-visually-hidden"> 2. What have you done with your vehicle?</span></a>
+                
+</dd></div>          <div class="govuk-summary-list__row">
+
+            <dt class="govuk-summary-list__key">3. Did you sell the vehicle privately, or to a motor trader?</dt>
+            <dd class="govuk-summary-list__value">Sold it privately to a person or business</dd>
+
+
+
+              <dd class="govuk-summary-list__actions">
+                                <a class="govuk-link" href="#step-3" data-step="3">
+                  Change
+                  <span class="govuk-visually-hidden"> 3. Did you sell the vehicle privately, or to a motor trader?</span></a>
+                
+</dd></div></dl>
+    
+</div>
+    </section>
+
+
+          </div>
+
+          <div class="govuk-grid-column-one-third">
+                          
+<div class="gem-c-contextual-sidebar govuk-!-display-none-print">
+
+      <div class="gem-c-related-navigation govuk-!-display-none-print">
+      <h2 class="gem-c-related-navigation__main-heading">
+        Related content
+      </h2>
+
+
+
+      <nav class="gem-c-related-navigation__nav-section">
+
+
+  <ul class="gem-c-related-navigation__link-list">
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">Scrapping your vehicle and insurance write-offs</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">Vehicle registration</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">Telling DVLA after someone dies</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">What to do if your vehicle has been stolen</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--other" href="#" data-reference="">Check the MOT history of a vehicle</a></li>
+        <li class="gem-c-related-navigation__link"><a class="govuk-link gem-c-related-navigation__section-link gem-c-related-navigation__section-link--sidebar gem-c-related-navigation__section-link--inline gem-c-related-navigation__section-link--other" href="#" data-reference="">Driver and vehicles account: sign in or set up</a></li>
+
+  </ul>
+</nav>
+
+</div>
+
+
+</div>
+
+
+          </div>
+      </div>
+
+    </main>
+    
+  </div>
+<div data-page="5" hidden="" class=""><div class="govuk-width-container"><a class="govuk-back-link" href="#step-4" data-step="4">Back</a>
+
+</div><main class="govuk-main-wrapper app-width-container app-main-class" id="main5" role="main">
+<div class="govuk-width-container">
+
+
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-two-thirds">
+<div class="govuk-warning-text">
+<span aria-hidden="true" class="govuk-warning-text__icon">!</span>
+<strong class="govuk-warning-text__text">
+<span class="govuk-visually-hidden">Warning</span>
+Do not use this service if you have sold your vehicle to a motor trader or garage. If you have sold your vehicle to a motor trader or garage then please select this link. <a class="govuk-link" href="#step-3" data-step="3">Sold your vehicle into the motor trade.</a>
+</strong>
+</div>
+<form novalidate="" autocomplete="off"><div class="govuk-form-group">
+<fieldset class="govuk-fieldset">
+<legend class="govuk-fieldset__legend">
+<h1 class="govuk-heading-l" tabindex="-1">Details of the vehicle being sold</h1>
+</legend>
+<div class="govuk-form-group"><label class="govuk-label" for="wizard_change_keeper_capture_vehicle_details_vehicle_registration_number">Vehicle registration number</label>
+<input class="govuk-input govuk-input--width-20 uppercase alphanumericOnly" autocomplete="off" maxlength="8" type="text" name="vehicle_registration_number" id="wizard_change_keeper_capture_vehicle_details_vehicle_registration_number" spellcheck="false" autocapitalize="characters" autocorrect="off">
+</div><div class="govuk-form-group"><label class="govuk-label" for="wizard_change_keeper_capture_vehicle_details_vehicle_v5_number">Latest V5C registration certificate (logbook) document reference number</label>
+<input class="govuk-input govuk-input--width-20 numericOnly" autocomplete="off" type="text" inputmode="numeric" maxlength="16" name="vehicle_v5_number" id="wizard_change_keeper_capture_vehicle_details_vehicle_v5_number" spellcheck="false">
+</div></fieldset>
+</div>
+<details class="govuk-details">
+<summary class="govuk-details__summary">
+<span class="expandable-content govuk-details__summary-text">Where to find your V5C document reference number</span>
+</summary>
+<div class="govuk-details__text">
+<p class="govuk-body">The 11-digit number is under “Registered keeper” on the V5C. Enter all 11 digits, including any leading zeros.</p></div>
+</details>
+<div id="inlineDb" class="govuk-body-s"><a href="#" class="govuk-link" data-db="select">Choose vehicle file</a> <span id="dbNote">vehicles.txt · 2 vehicles</span></div><button class="govuk-button" type="submit">Continue</button>
+
+</form></div>
+</div>
+
+</div>
+</main>
+</div>
+<div data-page="6" hidden="" class=""><div class="govuk-width-container"><a class="govuk-back-link" href="#step-5" data-step="5">Back</a>
+
+</div><main class="govuk-main-wrapper app-width-container app-main-class" id="main6" role="main">
+<div class="govuk-width-container">
+
+
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-two-thirds">
+<form novalidate="" autocomplete="off"><fieldset class="govuk-fieldset">
+<legend class="govuk-legend govuk-fieldset__legend--l">
+<h1 class="govuk-fieldset__heading" tabindex="-1">Do you want an email confirmation of the sale?</h1>
+</legend>
+<div class="govuk-form-group"><div class="govuk-radios govuk-radios--conditional"><div class="govuk-radios__item"><input aria-controls="conditional-email" id="wizard_change_keeper_capture_email_confirmation_email_receipt_decision" class="govuk-radios__input" type="radio" value="true" name="email_receipt_decision" autocomplete="off" aria-expanded="false"><label class="govuk-label govuk-radios__label" for="wizard_change_keeper_capture_email_confirmation_email_receipt_decision">Yes</label></div>
+<div class="govuk-radios__conditional govuk-radios__conditional--hidden" id="conditional-email" hidden="">
+<div class="govuk-form-group"><label class="govuk-label" for="wizard_change_keeper_capture_email_confirmation_email_address"><div>Your email address</div>
+</label><input class="govuk-input govuk-input--width-20 noSpace" autocomplete="off" maxlength="254" type="email" name="email_address" id="wizard_change_keeper_capture_email_confirmation_email_address" spellcheck="false" autocapitalize="none" autocorrect="off" disabled="">
+</div><div class="govuk-form-group"><label class="govuk-label" for="wizard_change_keeper_capture_email_confirmation_email_address_confirmation"><div>Confirm email address</div>
+</label><input class="govuk-input govuk-input--width-20 noSpace" autocomplete="off" maxlength="254" type="email" name="email_address_confirmation" id="wizard_change_keeper_capture_email_confirmation_email_address_confirmation" spellcheck="false" autocapitalize="none" autocorrect="off" disabled="">
+</div></div>
+<div class="govuk-radios__item"><input id="wizard_change_keeper_capture_email_confirmation_email_receipt_decision_1" class="govuk-radios__input" type="radio" value="false" name="email_receipt_decision" autocomplete="off"><label class="govuk-label govuk-radios__label" for="wizard_change_keeper_capture_email_confirmation_email_receipt_decision_1">No</label></div>
+</div></div></fieldset>
+<div class="govuk-button-group">
+<button class="govuk-button" type="submit">Continue</button>
+
+</div>
+</form></div>
+<div class="govuk-grid-column-one-third">
+<aside class="govuk-!-margin-bottom-8">
+<h2>Vehicle details</h2>
+<dl class="govuk-summary-list">
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Registration number</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0">
+<span class="reg-mark reg-mark-sm" data-field="registration"></span>
+</dd>
+</div>
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Make</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0" data-field="make"></dd>
+</div>
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Model</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0" data-field="model"></dd>
+</div>
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Colour</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0" data-field="colour"></dd>
+</div>
+</dl>
+<p class="govuk-warning-text govuk-!-margin-bottom-0">
+<span aria-hidden="true" class="govuk-warning-text__icon">!</span>
+<strong class="govuk-warning-text__text">
+If the vehicle details shown are incorrect please abandon this transaction and send V5C registration certificate (logbook) with a covering letter to DVLA, Swansea, SA99 1BA.
+</strong>
+<span class="govuk-visually-hidden">
+Warning
+</span>
+</p>
+</aside>
+
+</div>
+
+</div>
+
+
+</div>
+</main>
+</div>
+<div data-page="7" hidden="" class=""><div class="govuk-width-container"><a class="govuk-back-link" href="#step-6" data-step="6">Back</a>
+
+</div><main class="govuk-main-wrapper app-width-container app-main-class" id="main7" role="main">
+<div class="govuk-width-container">
+
+
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-two-thirds">
+<form novalidate="" autocomplete="off"><fieldset class="govuk-fieldset">
+<legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+<h1 class="govuk-fieldset__heading" tabindex="-1">Is the vehicle being sold to a private individual or a business?</h1>
+</legend>
+<div class="govuk-form-group"><div class="govuk-radios"><div class="govuk-radios__item"><input id="wizard_change_keeper_capture_private_or_business_decision_private_or_business" class="govuk-radios__input" type="radio" value="PRIVATE" name="private_or_business" autocomplete="off"><label class="govuk-label govuk-radios__label" for="wizard_change_keeper_capture_private_or_business_decision_private_or_business">Private individual</label></div>
+<div class="govuk-radios__item"><input id="wizard_change_keeper_capture_private_or_business_decision_private_or_business_1" class="govuk-radios__input" type="radio" value="BUSINESS" name="private_or_business" autocomplete="off"><label class="govuk-label govuk-radios__label" for="wizard_change_keeper_capture_private_or_business_decision_private_or_business_1">Business</label></div>
+</div></div></fieldset>
+<div class="govuk-button-group">
+<button class="govuk-button" type="submit">Continue</button>
+
+</div>
+</form></div>
+<div class="govuk-grid-column-one-third">
+<aside class="govuk-!-margin-bottom-8">
+<h2>Vehicle details</h2>
+<dl class="govuk-summary-list">
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Registration number</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0">
+<span class="reg-mark reg-mark-sm" data-field="registration"></span>
+</dd>
+</div>
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Make</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0" data-field="make"></dd>
+</div>
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Model</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0" data-field="model"></dd>
+</div>
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Colour</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0" data-field="colour"></dd>
+</div>
+</dl>
+<p class="govuk-warning-text govuk-!-margin-bottom-0">
+<span aria-hidden="true" class="govuk-warning-text__icon">!</span>
+<strong class="govuk-warning-text__text">
+If the vehicle details shown are incorrect please abandon this transaction and send V5C registration certificate (logbook) with a covering letter to DVLA, Swansea, SA99 1BA.
+</strong>
+<span class="govuk-visually-hidden">
+Warning
+</span>
+</p>
+</aside>
+
+</div>
+
+</div>
+
+
+</div>
+</main>
+</div>
+<div data-page="8" hidden="" class=""><div class="govuk-width-container"><a class="govuk-back-link" href="#step-7" data-step="7">Back</a>
+
+</div><main class="govuk-main-wrapper app-width-container app-main-class" id="main8" role="main">
+<div class="govuk-width-container">
+
+
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-two-thirds">
+<form novalidate="" autocomplete="off"><h1 class="govuk-heading-l" tabindex="-1">Enter new keeper name and address</h1>
+<p>These should be the details of the person you sold the vehicle to. We will use these details to update our records and issue a new V5C registration certificate (logbook).</p>
+<fieldset class="govuk-fieldset">
+<legend class="govuk-fieldset__legend">
+Title
+</legend>
+<div class="govuk-form-group"><div class="govuk-radios govuk-radios--conditional"><div class="govuk-radios__item"><input id="wizard_change_keeper_capture_new_keeper_information_title" class="govuk-radios__input" type="radio" value="MR" name="title" autocomplete="off"><label class="govuk-label govuk-radios__label" for="wizard_change_keeper_capture_new_keeper_information_title">Mr</label></div>
+<div class="govuk-radios__item"><input id="wizard_change_keeper_capture_new_keeper_information_title_1" class="govuk-radios__input" type="radio" value="MRS" name="title" autocomplete="off"><label class="govuk-label govuk-radios__label" for="wizard_change_keeper_capture_new_keeper_information_title_1">Mrs</label></div>
+<div class="govuk-radios__item"><input id="wizard_change_keeper_capture_new_keeper_information_title_2" class="govuk-radios__input" type="radio" value="MISS" name="title" autocomplete="off"><label class="govuk-label govuk-radios__label" for="wizard_change_keeper_capture_new_keeper_information_title_2">Miss</label></div>
+<div class="govuk-radios__item"><input id="wizard_change_keeper_capture_new_keeper_information_title_3" class="govuk-radios__input" type="radio" value="OTHER" name="title" aria-controls="conditional-other-title" autocomplete="off" aria-expanded="false"><label class="govuk-label govuk-radios__label" for="wizard_change_keeper_capture_new_keeper_information_title_3">Other</label></div>
+</div><div class="govuk-radios__conditional govuk-radios__conditional--hidden" id="conditional-other-title" hidden="">
+<div class="govuk-form-group"><label class="govuk-label" for="wizard_change_keeper_capture_new_keeper_information_other_title"><div>Other title</div>
+<div class="govuk-hint">(10 characters maximum)</div>
+</label><input class="govuk-input govuk-input--width-10 uppercase" autocomplete="off" maxlength="10" type="text" name="other_title" id="wizard_change_keeper_capture_new_keeper_information_other_title" spellcheck="false" disabled="">
+</div></div>
+</div></fieldset>
+<div class="govuk-form-group"><label class="govuk-label" for="wizard_change_keeper_capture_new_keeper_information_forename"><div>First name(s)</div>
+</label><input class="govuk-input govuk-input--width-20 uppercase" autocomplete="off" maxlength="25" type="text" name="forename" id="wizard_change_keeper_capture_new_keeper_information_forename" spellcheck="false">
+</div><div class="govuk-form-group"><label class="govuk-label" for="wizard_change_keeper_capture_new_keeper_information_surname"><div>Last Name</div>
+</label><input class="govuk-input govuk-input--width-20 uppercase" autocomplete="off" maxlength="25" type="text" name="surname" id="wizard_change_keeper_capture_new_keeper_information_surname" spellcheck="false">
+</div>
+<div class="govuk-form-group">
+<label class="govuk-label" for="keeper-address">Address</label>
+<div id="keeper-address-hint" class="govuk-hint"></div>
+<textarea class="govuk-input uppercase" id="keeper-address" name="address" rows="4" autocomplete="off" spellcheck="false" aria-describedby="keeper-address-hint"></textarea>
+</div>
+<div class="govuk-button-group">
+<button class="govuk-button" type="submit">Continue</button>
+
+</div>
+</form></div>
+<div class="govuk-grid-column-one-third">
+<aside class="govuk-!-margin-bottom-8">
+<h2>Vehicle details</h2>
+<dl class="govuk-summary-list">
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Registration number</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0">
+<span class="reg-mark reg-mark-sm" data-field="registration"></span>
+</dd>
+</div>
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Make</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0" data-field="make"></dd>
+</div>
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Model</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0" data-field="model"></dd>
+</div>
+<div class="govuk-summary-list__row govuk-summary-list__row--no-border">
+<dt class="govuk-summary-list__key">Colour</dt>
+</div>
+<div class="govuk-summary-list__row">
+<dd class="govuk-summary-list__value govuk-!-padding-top-0" data-field="colour"></dd>
+</div>
+</dl>
+<p class="govuk-warning-text govuk-!-margin-bottom-0">
+<span aria-hidden="true" class="govuk-warning-text__icon">!</span>
+<strong class="govuk-warning-text__text">
+If the vehicle details shown are incorrect please abandon this transaction and send V5C registration certificate (logbook) with a covering letter to DVLA, Swansea, SA99 1BA.
+</strong>
+<span class="govuk-visually-hidden">
+Warning
+</span>
+</p>
+</aside>
+
+</div>
+
+</div>
+
+
+</div>
+</main>
+</div>
+<div data-page="9" hidden class="govuk-width-container" id="practice-end">
+ <a class="govuk-back-link" data-step="8" href="#step-8">Back</a>
+ <main class="govuk-main-wrapper app-width-container app-main-class" id="main9" aria-labelledby="practice-thanks">
+ <div class="govuk-grid-row"><div class="govuk-grid-column-two-thirds">
+  <section class="practice-done" aria-labelledby="practice-thanks">
+   <p class="govuk-body practice-tag"></p>
+   <h1 class="govuk-heading-l" id="practice-thanks" tabindex="-1"><svg class="practice-tick" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.5l6 6L21 5.5"/></svg>Thank you</h1>
+   <p class="govuk-body">The application is being processed.</p>
+   <p class="govuk-body practice-ref">
+    <span>Practice transaction ID: <strong id="practice-id" dir="ltr"></strong></span>
+    <span>Transaction date: <strong><time id="practice-date"></time></strong></span>
+   </p>
+  </section>
+  <h2 class="govuk-heading-m">New keeper details</h2>
+  <dl class="govuk-summary-list">
+   <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Name</dt><dd class="govuk-summary-list__value" id="practice-name" dir="auto"></dd></div>
+   <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Address</dt><dd class="govuk-summary-list__value" id="practice-address" dir="auto"></dd></div>
+   <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Seller’s email</dt><dd class="govuk-summary-list__value" id="practice-email"></dd></div>
+  </dl>
+  <button type="button" class="govuk-button" data-step="0">Start again</button>
+ </div></div>
+ </main>
+</div>
+<footer><div class="govuk-width-container"><a class="govuk-link" href="#step-0" data-step="0">Start again</a><span></span></div></footer>
+<script>'use strict';
+(() => {
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const screens=$$('[data-page]'), forms=screens.map(s=>s.querySelector('form'));
+const message=$('#message'), toolbar=$('#dbOptions'), manage=$('#manage'), fileInput=$('#picker');
+// Folder mode: the on-device preview serves this HTML and its adjacent text file.
+// A directly opened document has no silent permission to access sibling files.
+const localOrigin=/^https?:$/.test(location.protocol) &&
+  ['localhost','127.0.0.1','[::1]'].includes(location.hostname.toLowerCase());
+let autoMode=localOrigin, fileState='', attempt=0;
+const nativePicker=typeof window.showOpenFilePicker==='function' && window.isSecureContext;
+let page=0, limit=0, revision=0, historyGroup=0, busy=false, selected=null, total=0, vehicle=null;
+let fallbackSubmit=false, chooserInUse=false, remembered=false;
+const markers=['no','sold-it','sold-it-privately-to-a-person-or-business'];
+const field=(i,k)=>forms[i].querySelector('[name="'+k+'"]');
+const val=(i,k)=>forms[i].elements.namedItem(k).value.trim();
+const regKey=s=>s.toUpperCase().replace(/\s+/g,'');
+const docKey=s=>s.replace(/\s+/g,'');
+const nameFor=(i)=>screens[i].querySelector('h1').textContent.trim().replace(/\s+/g,' ');
+const reg=field(5,'vehicle_registration_number'), ref=field(5,'vehicle_v5_number');
+reg.setAttribute('autocapitalize','characters');reg.setAttribute('autocorrect','off');
+ref.setAttribute('inputmode','numeric');
+$$('input[type=email]').forEach(e=>{e.setAttribute('autocapitalize','none');e.setAttribute('autocorrect','off');});
+function forgetError(){
+ message.hidden=true;message.replaceChildren();
+ $$('[aria-invalid]').forEach(e=>e.removeAttribute('aria-invalid'));
+}
+function report(text,target,info=false){
+ forgetError();message.classList.toggle('info',info);
+ const line=document.createElement('span');line.textContent=text;message.append(line);
+ if(target){
+   target.setAttribute('aria-invalid','true');
+   const a=document.createElement('a');a.className='govuk-link';a.href='#';a.textContent=' Check this answer';
+   a.addEventListener('click',e=>{e.preventDefault();target.focus();target.scrollIntoView({block:'center'});});
+   message.append(' ',a);
+ }
+ message.hidden=false;message.focus();message.scrollIntoView({block:'center'});
+ return false;
+}
+function resetAfter(i){
+ if(i<=5)clearPractice();
+ for(let k=i+1;k<=8;k++)if(forms[k])forms[k].reset();
+ if(i<=5){vehicle=null;$$('[data-field]').forEach(x=>x.textContent='');}
+ if(i<5)$$('details[open]').forEach(x=>x.open=false);
+ limit=Math.min(limit,i);conditions();
+}
+function conditions(){
+ $$('input[aria-controls]').forEach(r=>{
+   const part=document.getElementById(r.getAttribute('aria-controls'));
+   if(!part)return;
+   part.hidden=!r.checked;part.classList.toggle('govuk-radios__conditional--hidden',!r.checked);
+   r.setAttribute('aria-expanded',String(r.checked));
+   part.querySelectorAll('input').forEach(input=>input.disabled=!r.checked);
+ });
+}
+function panel(open){
+ toolbar.hidden=!open;manage.setAttribute('aria-expanded',String(open));
+ if(open)window.scrollTo(0,0);
+}
+// Only the name of a file relative to this local project, or an explicitly
+// authorised browser handle, can be saved. No vehicle records are cached.
+const defaultPath='vehicles.txt',pathBox=$('#sourcePath'),linkBtn=$('#linkPath');
+let currentPath=defaultPath, permissionPending=false, reconnecting=false;
+const dbHint=$('#sourceHint'), resultText=$('#linkResult');
+function note(text,error=false){
+ resultText.textContent=text;resultText.hidden=!text;
+ resultText.classList.toggle('problem',error);
+}
+function notifyDb(){
+ const count=total+(total===1?' vehicle':' vehicles');
+ const live=selected&&selected.kind==='file';
+ const ready=total>0&&!fileState&&!permissionPending;
+ const title=autoMode?currentPath:selected?selected.name:'';
+ const detail=fileState||(title?title+' · '+count:'No file linked.');
+ $('#dbStatus').textContent=detail;$('#dbNote').textContent=detail;
+ manage.classList.toggle('connected',ready);
+ manage.textContent=ready?'Vehicle file ('+total+')':'Vehicle file';
+ $('#forget').hidden=autoMode?currentPath===defaultPath:!selected;
+ $('#forget').textContent=localOrigin?'Use vehicles.txt instead':'Forget file';
+ $('#folderSettings').hidden=!localOrigin;
+ $('#chooseDevice').textContent=nativePicker?'Choose text file':localOrigin?'Choose for this session':'Choose text file';
+ $('#inlineDb a').textContent='Choose vehicle file';
+ $('#allow').hidden=!permissionPending;
+ if(autoMode){
+  dbHint.textContent='Continue reads the saved file again for every lookup. Keep it beside this page or enter a path within the same folder.';
+  $('#remember').textContent=currentPath===defaultPath?
+   'The default location works even if the folder moves. Only the file location is used. No records are saved in this browser.':
+   remembered?'This preview remembers the location only. If you switch apps or clear browser data, you may need to set it again.':
+   'This location is only available until you close the page. For automatic access on reopening, keep vehicles.txt beside this page.';
+ }else if(live){
+  dbHint.textContent='The page reads the linked file at each lookup. Edit the original text file and save it before pressing Continue.';
+  $('#remember').textContent=remembered?'File link saved. Your browser may ask you to confirm read access when you reopen this page.':'The file is connected, but the browser could not save the link. You may need to select it again when you reopen the page.';
+ }else if(selected){
+  dbHint.textContent='This selection is a copy for this session only. Select it again after editing the original.';
+  $('#remember').textContent=localOrigin?'For automatic updates, use the location above instead.':'For automatic updates, open the folder containing the HTML and vehicles.txt in an on-device local preview app.';
+ }else{
+  dbHint.textContent=localOrigin?'Open a text file in the project folder.':'For automatic phone lookups, open the whole folder containing the HTML and vehicles.txt in a local preview app.';
+  $('#remember').textContent=nativePicker?'Choose a file once. This browser can remember its link, subject to read permission.':'This browser can only use a manually selected file for the current session.';
+ }
+}
+
+// One fictional reference per offline run, even when going back to correct a name.
+let practiceRun=null;
+function finishPractice(){
+ if(!practiceRun){
+  const random=crypto.getRandomValues(new Uint8Array(4));
+  const token=Array.from(random,b=>b.toString(16).padStart(2,'0')).join('').toUpperCase();
+  const now=new Date();
+  let date;
+  try{
+   const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(now);
+   const part=type=>parts.find(p=>p.type===type).value;
+   date=[part('day'),part('month'),part('year')];
+  }catch{
+   date=[String(now.getDate()).padStart(2,'0'),String(now.getMonth()+1).padStart(2,'0'),String(now.getFullYear())];
+  }
+  practiceRun={id:'DVLA-'+token.slice(0,4)+'-'+token.slice(4),date:date.join('/'),iso:date.slice().reverse().join('-')};
+ }
+ const title=val(8,'title');
+ const keeperTitle=title==='OTHER'?val(8,'other_title'):title;
+ const keeperName=[keeperTitle,val(8,'forename'),val(8,'surname')].filter(Boolean).join(' ');
+ $('#practice-id').textContent=practiceRun.id;
+ $('#practice-date').textContent=practiceRun.date;
+ $('#practice-date').dateTime=practiceRun.iso;
+ $('#practice-name').textContent=keeperName.toUpperCase();
+ $('#practice-address').textContent=val(8,'address').toUpperCase()||'Not entered';
+ $('#practice-email').textContent=val(6,'email_receipt_decision')==='true'?val(6,'email_address')||'Not entered':'Not entered';
+}
+function clearPractice(){
+ practiceRun=null;
+ for(const key of ['id','date','name','address','email'])$('#practice-'+key).textContent='';
+ $('#practice-date').removeAttribute('datetime');
+}
+
+function display(n){
+ const mark=$('#offline .practice');
+ if(!mark.hasAttribute('data-original'))mark.dataset.original=mark.textContent;
+ mark.textContent=mark.dataset.original;
+ if(n===9)finishPractice();
+ page=n;revision++;forgetError();panel(false);
+ screens.forEach((s,i)=>s.hidden=i!==n);
+ $('#service').textContent=n>=5?'Private sale of a vehicle':'Vehicle sale';
+ document.title=nameFor(n);
+ if(n>=6&&vehicle)$$('[data-field]').forEach(e=>e.textContent=vehicle[e.dataset.field]);
+ conditions();window.scrollTo(0,0);
+ const heading=screens[n].querySelector('h1');
+ try{heading.focus({preventScroll:true});}catch{heading.focus();}
+ window.scrollTo(0,0);
+}
+function move(n,viaHistory=false){
+ if(n===0){
+  historyGroup++;resetAfter(0);limit=0;
+ }else{
+  if(n>limit+1||n>9||(n>5&&!vehicle))return;
+  limit=Math.max(n,limit);
+ }
+ if(!viaHistory)try{history.pushState({step:n,group:historyGroup},'','#step-'+n)}catch{}
+ display(n);
+}
+function historyStep(){
+ const s=history.state;
+ if(!s||s.group!==historyGroup||s.step===0){resetAfter(0);display(0);return;}
+ display(Math.max(0,Math.min(limit,s.step,vehicle?9:5)));
+}
+window.addEventListener('popstate',historyStep);
+try{history.replaceState({step:0,group:0},'','#step-0')}catch{}
+function normalizedRow(s){
+ const columns=s.split('|').map(x=>x.trim());
+ if(columns.length!==5||columns.some(x=>!x.length))return null;
+ const [registration,doc,make,model,colour]=columns;
+ const key=regKey(registration),id=docKey(doc);
+ if(!/^[A-Z0-9]{1,7}$/.test(key)||!/^\d{11}$/.test(id))return null;
+ return {key,id,registration:registration.toUpperCase().replace(/\s+/g,' '),make,model,colour};
+}
+class DataProblem extends Error{}
+function database(text){
+ if(text.includes('\u0000'))throw new DataProblem('Save the vehicle file as UTF-8 text in Notepad, then try again.');
+ const index=new Map();
+ const lines=text.replace(/^\uFEFF/,'').split(/\r\n?|\n/);
+ for(let k=0;k<lines.length;k++){
+   const line=lines[k].trim();
+   if(!line||line.startsWith('#'))continue;
+   const row=normalizedRow(line);
+   if(!row)throw new DataProblem('Check line '+(k+1)+' of the vehicle file. Use registration|11-digit reference|make|model|colour.');
+   const pair=row.key+'|'+row.id;
+   if(index.has(pair))throw new DataProblem('Line '+(k+1)+' repeats a registration and reference. Remove the duplicate and save the text file.');
+   index.set(pair,{registration:row.registration,make:row.make,model:row.model,colour:row.colour});
+ }
+ if(!index.size)throw new DataProblem('The vehicle file has no records. Add a vehicle row, save the file and try again.');
+ return index;
+}
+// The location is always relative to the current page. Never store the port,
+// an absolute device path, a content URI, or a remote URL.
+function cleanPath(s){
+ const path=String(s).trim().replace(/\\/g,'/').replace(/^\.\//,'');
+ const parts=path.split('/');
+ if(path.length>600 || !/\.txt$/i.test(path) || parts.some(t=>!t||t==='.'||t==='..'||t!==t.trim()||/[\x00-\x1f\x7f%:?*#<>|"\\]/.test(t))){
+   throw new DataProblem('Use a file name or a folder inside this project, for example vehicles.txt or data/vehicles.txt. Do not enter a phone storage path or a web address.');
+ }
+ return path;
+}
+async function fromFolder(path=currentPath){
+ if(!localOrigin)throw new DataProblem('Open the folder in a local preview app to use a file location.');
+ const url=new URL('./'+cleanPath(path).split('/').map(encodeURIComponent).join('/'),location.href);
+ if(url.origin!==location.origin)throw new DataProblem('The text file must be in the same project.');
+ const controller=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),6500);
+ try{
+  // Send only a cache-buster to this device. No personal or vehicle inputs.
+  url.searchParams.set('read',Date.now()+'-'+(++attempt));
+  const reply=await fetch(url.href,{method:'GET',mode:'same-origin',cache:'no-store',credentials:'omit',
+    redirect:'error',referrerPolicy:'no-referrer',signal:controller.signal});
+  if(reply.status===404)throw new DataProblem('Cannot find '+path+'. Check the file in your project folder, or change its location under Vehicle file.');
+  if(!reply.ok)throw new DataProblem('Unable to open '+path+'. Check the folder permissions and try again.');
+  if(Number(reply.headers.get('Content-Length'))>25*1024*1024)throw new DataProblem('Use a vehicle file under 25 MB.');
+  const text=await reply.text();
+  if(/^\s*(?:<!doctype|<html|<head|<body)/i.test(text))throw new DataProblem('The viewer returned an HTML page instead of '+path+'. Check the location under Vehicle file.');
+  return database(text);
+ }catch(e){
+   if(e instanceof DataProblem)throw e;
+   throw new DataProblem('Could not read '+path+'. Reopen the local folder and try again, or check the location under Vehicle file.');
+ }finally{clearTimeout(timeout);}
+}
+async function checkFolder(){
+ const id=++dbVersion;
+ fileState='Checking '+currentPath+'…';total=0;notifyDb();
+ try{
+  const rows=await fromFolder();
+  if(id!==dbVersion||!autoMode)return;
+  fileState='';total=rows.size;
+ }catch(e){
+  if(id!==dbVersion||!autoMode)return;
+  total=0;fileState=e.message;
+ }
+ notifyDb();
+}
+
+async function rowsFor(source){
+ const f=source.kind==='file'?await source.getFile():source;
+ if(!/\.txt$/i.test(f.name))throw new DataProblem('Choose a plain text vehicle file ending in .txt.');
+ if(f.size>25*1024*1024)throw new DataProblem('Choose a vehicle text file smaller than 25 MB.');
+ if(typeof f.text==='function')return database(await f.text());
+ return database(await new Promise((yes,no)=>{
+   const reader=new FileReader();
+   reader.onload=()=>yes(reader.result);reader.onerror=()=>no(reader.error);
+   reader.readAsText(f,'UTF-8');
+ }));
+}
+// Optional browser storage contains only a read-only handle. Never store records or answers.
+let cacheTask=null,dbVersion=0;
+function storage(){
+ if(!cacheTask)cacheTask=new Promise((resolve,reject)=>{
+  const q=indexedDB.open('PrivateSale.Offline.vehicleSource.v1.'+location.pathname,1);
+  q.onupgradeneeded=()=>q.result.createObjectStore('settings');
+  q.onsuccess=()=>resolve(q.result);
+  q.onerror=()=>reject(q.error);q.onblocked=()=>reject(Error('Busy'));
+ });
+ return cacheTask;
+}
+async function rememberHandle(h){
+ try{
+  const db=await storage();
+  await new Promise((y,n)=>{
+   const t=db.transaction('settings','readwrite'),st=t.objectStore('settings');
+   if(h)st.put(h,'file');else st.delete('file');
+   t.oncomplete=y;t.onabort=()=>n(t.error);t.onerror=()=>n(t.error);
+  });
+  return !!h;
+ }catch{return false;}
+}
+// The stored setting is either a relative path or a file handle, never a snapshot.
+// Existing links from the previous version use the same IndexedDB key.
+async function restore(){
+ const id=dbVersion;
+ let saved=null;
+ try{
+  const db=await storage();
+  saved=await new Promise((y,n)=>{
+   const q=db.transaction('settings').objectStore('settings').get('file');
+   q.onsuccess=()=>y(q.result);q.onerror=()=>n(q.error);
+  });
+ }catch{}
+ if(id!==dbVersion)return;
+ if(saved&&saved.kind==='file'&&typeof saved.getFile==='function'){
+   autoMode=false;selected=saved;remembered=true;total=0;
+   permissionPending=true;fileState=saved.name+' · Checking access…';notifyDb();
+   try{
+     const granted=await saved.queryPermission({mode:'read'});
+     if(id!==dbVersion)return;
+     if(granted!=='granted'){
+       fileState=saved.name+' · Tap Allow access or press Continue to reconnect.';
+     }else{
+       permissionPending=false;
+       const rows=await rowsFor(saved);
+       if(id!==dbVersion)return;
+       total=rows.size;fileState='';
+     }
+   }catch(e){
+     if(id!==dbVersion)return;
+     fileState=e instanceof DataProblem?e.message:'The saved file is unavailable. Check its location or choose a different file.';
+   }
+   notifyDb();return;
+ }
+ if(localOrigin){
+   if(saved&&saved.type==='folder'&&typeof saved.path==='string'){
+    try{currentPath=cleanPath(saved.path);remembered=true;}catch{
+     fileState='Invalid saved file location. Open Vehicle file and set the location again.';notifyDb();return;
+    }
+   }
+   pathBox.value=currentPath;autoMode=true;
+   return checkFolder();
+ }
+ notifyDb();
+}
+function clearVehicle(){
+ resetAfter(5);forgetError();
+ if(page>5)move(5);
+}
+async function saveLocation(){
+ if(!localOrigin||reconnecting||busy)return;
+ const id=++dbVersion;
+ reconnecting=true;linkBtn.disabled=true;pathBox.readOnly=true;
+ note('Checking the file…');forgetError();
+ try{
+  const path=cleanPath(pathBox.value);
+  const rows=await fromFolder(path);
+  if(id!==dbVersion)return;
+  const stored=await rememberHandle({type:'folder',path});
+  if(id!==dbVersion)return;
+  clearVehicle();
+  autoMode=true;fileState='';total=rows.size;selected=null;remembered=stored;
+  currentPath=path;pathBox.value=path;permissionPending=false;notifyDb();panel(true);
+  note(path===defaultPath?'Connected. This location works automatically whenever you open the folder.':
+    stored?'Location saved. Each lookup reads the latest file.':'Connected for this session. Your preview could not save this location.',!stored&&path!==defaultPath);
+ }catch(e){
+  if(id===dbVersion)note((e instanceof DataProblem?e.message:'Unable to read that file.')+' The previous location has not changed.',true);
+ }finally{reconnecting=false;linkBtn.disabled=false;pathBox.readOnly=false;}
+}
+async function reconnect(){
+ const h=selected,id=dbVersion;
+ if(!h||h.kind!=='file'||reconnecting||busy)return;
+ reconnecting=true;
+ try{
+   if(await h.requestPermission({mode:'read'})!=='granted')throw new DataProblem('Read access was not granted. Allow access or choose another file.');
+   const rows=await rowsFor(h);
+   if(id!==dbVersion)return;
+   permissionPending=false;total=rows.size;fileState='';notifyDb();note('File connected.');forgetError();
+ }catch(e){
+   if(id===dbVersion){fileState=e instanceof DataProblem?e.message:'The saved file could not be opened. Choose it again if it has moved.';total=0;notifyDb();}
+ }finally{reconnecting=false;}
+}
+function disconnect(){
+ dbVersion++;selected=null;total=0;remembered=false;fileState='';permissionPending=false;
+ currentPath=defaultPath;pathBox.value=defaultPath;autoMode=localOrigin;
+ rememberHandle(null);clearVehicle();reg.value='';ref.value='';note('');panel(false);
+ if(localOrigin)checkFolder();else notifyDb();
+}
+
+function fileError(e){
+ if(e&&e.name==='AbortError')return;
+ const msg=e instanceof DataProblem?e.message:'Cannot read the vehicle file. Save it, then choose the file again.';
+ report(msg);
+ if(page!==5)panel(true);
+}
+async function attach(source,andSubmit){
+ const id=++dbVersion;
+ try{
+   const rows=await rowsFor(source);
+   if(id!==dbVersion)return;
+   clearVehicle();fileState='';permissionPending=false;note('');
+   autoMode=false;selected=source;total=rows.size;remembered=false;
+   forgetError();notifyDb();panel(false);
+   if(andSubmit&&page===5)useRows(rows);
+   else if(page===5)reg.focus();
+   const stored=source.kind==='file'?await rememberHandle(source):false;
+   if(id===dbVersion){remembered=stored;notifyDb();}
+ }catch(e){if(id===dbVersion)fileError(e);}
+}
+// A dropped file grants the same read access on supported browsers.
+document.addEventListener('dragover',e=>{
+ if(e.dataTransfer && [...e.dataTransfer.types].includes('Files')){e.preventDefault();e.dataTransfer.dropEffect='copy';}
+});
+document.addEventListener('drop',async e=>{
+ e.preventDefault();
+ if(busy||reconnecting)return;
+ if(e.dataTransfer.files.length!==1){report('Drop one vehicle text file at a time.');return;}
+ const file=e.dataTransfer.files[0],item=e.dataTransfer.items[0];
+ let h=null;
+ try{if(item && typeof item.getAsFileSystemHandle==='function')h=await item.getAsFileSystemHandle();}catch{}
+ if(h&&h.kind!=='file'){report('Select a text file, not a folder.');return;}
+ await attach(h||file,false);
+});
+function basicPicker(andSubmit){
+ fallbackSubmit=andSubmit;fileInput.value='';fileInput.click();
+}
+fileInput.addEventListener('change',()=>{
+ const f=fileInput.files[0];fileInput.value='';
+ if(f)attach(f,fallbackSubmit);
+});
+async function choose(andSubmit){
+ if(chooserInUse||reconnecting||busy)return;
+ dbVersion++;chooserInUse=true;
+ try{
+   if(!nativePicker){basicPicker(andSubmit);return;}
+   let h;
+   try{
+      [h]=await window.showOpenFilePicker({id:'sale-vehicles',multiple:false,types:[{description:'Vehicle text file',accept:{'text/plain':['.txt']}}]});
+   }catch(e){
+      if(e.name!=='AbortError')basicPicker(andSubmit);
+      return;
+   }
+   await attach(h,andSubmit);
+ }finally{chooserInUse=false;}
+}
+function useRows(rows){
+ const enteredReg=regKey(reg.value),enteredRef=docKey(ref.value);
+ const hit=rows.get(enteredReg+'|'+enteredRef);
+ if(!hit){
+    resetAfter(5);
+    return report('No matching vehicle in the vehicle file. Check both the registration and the 11-digit document reference.',reg);
+ }
+ if(!vehicle||Object.keys(hit).some(k=>hit[k]!==vehicle[k]))resetAfter(5);
+ vehicle=hit;
+ move(6);
+}
+async function lookup(){
+ if(reconnecting||chooserInUse)return;
+ if(!/^[A-Z0-9]{1,7}$/.test(regKey(reg.value)))return report('Enter the registration number using up to 7 letters and numbers, with or without a space.',reg);
+ if(!/^\d{11}$/.test(docKey(ref.value)))return report('Enter the 11 digits of the document reference number.',ref);
+ if(!autoMode&&!selected)return choose(true);
+ if(busy)return;
+ const request=revision, source=selected, id=autoMode?++dbVersion:dbVersion;
+ busy=true;
+ try{
+  if(!autoMode&&source.kind==='file'&&(permissionPending || await source.queryPermission({mode:'read'})!=='granted')){
+   if(await source.requestPermission({mode:'read'})!=='granted')throw new DataProblem('This file needs read access. Tap Vehicle file and allow access, or choose the file again.');
+  }
+  const rows=autoMode?await fromFolder():await rowsFor(source);
+  if(request!==revision||id!==dbVersion||page!==5)return;
+  permissionPending=false;fileState='';total=rows.size;notifyDb();useRows(rows);
+ }catch(e){
+   if(request===revision&&id===dbVersion){
+     resetAfter(5);
+     if(autoMode||source.kind==='file'){
+       if(!autoMode)permissionPending=e.name==='NotAllowedError'||e.name==='SecurityError'||String(e.message).includes('read access');
+       fileState=e instanceof DataProblem?e.message:'Cannot open the saved link. Check the file, or use Vehicle file to choose it again.';
+       total=0;notifyDb();
+     }
+     fileError(e);
+   }
+ }finally{busy=false;}
+}
+function submit(){
+ forgetError();let f=forms[page];
+ if(page<=3){
+  const choice=val(page,'response');
+  if(!choice)return report('Select an answer before continuing.',f.querySelector('input'));
+  if(choice!==markers[page-1])return report('This route is not in the saved pages. To practise a private sale, select “'+['No','Sold it','Sold it privately to a person or business'][page-1]+'”.',null,true);
+ }else if(page===5){lookup();return;}
+ else if(page===6){
+  const answer=val(6,'email_receipt_decision');
+  if(!answer)return report('Select Yes or No.',f.querySelector('input'));
+  if(answer==='true'){
+    const a=field(6,'email_address'),b=field(6,'email_address_confirmation');
+    if(!a.value.trim()||!a.validity.valid)return report('Enter a valid example email address.',a);
+    if(a.value.trim().toLowerCase()!==b.value.trim().toLowerCase())return report('The email addresses must match.',b);
+  }
+ }else if(page===7){
+  const choice=val(7,'private_or_business');
+  if(!choice)return report('Select a private individual or a business.',f.querySelector('input'));
+  if(choice!=='PRIVATE')return report('The saved pages stop here for a business. Select “Private individual” to open the supplied new keeper name page.',null,true);
+ }else if(page===8){
+  const t=val(8,'title');
+  if(!t)return report('Select a title.',f.querySelector('input'));
+  if(t==='OTHER'&&!val(8,'other_title'))return report('Enter the other title.',field(8,'other_title'));
+  if(!val(8,'forename'))return report('Enter the first name(s).',field(8,'forename'));
+  if(!val(8,'surname'))return report('Enter the last name.',field(8,'surname'));
+ }
+ move(page+1);
+}
+document.addEventListener('submit',e=>{e.preventDefault();if(e.target===forms[page])submit();});
+document.addEventListener('change',e=>{
+ if(!e.target.matches('input[type="radio"]'))return;
+ forgetError();conditions();
+ if(page<4)resetAfter(page);
+ if(page===6&&!e.target.checked)return;
+ if(page===6&&e.target.value==='false')field(6,'email_address').value=field(6,'email_address_confirmation').value='';
+ if(page===7||page===8)resetAfter(page);
+ if(page===8&&e.target.value!=='OTHER')field(8,'other_title').value='';
+});
+document.addEventListener('input',e=>{
+ if(!e.target.matches('form input,form textarea'))return;
+ forgetError();revision++;
+ if(page===5)resetAfter(5);
+});
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a,button');if(!a)return;
+ if(a.hasAttribute('data-step')){e.preventDefault();move(Number(a.dataset.step));}
+ else if(a.hasAttribute('data-db')){e.preventDefault();choose(false);}
+ else if(a.hasAttribute('data-reference')){e.preventDefault();report('This link was not saved with the nine offline pages. Use Back or continue on this page.',null,true);}
+});
+$('#forget').onclick=disconnect;
+manage.onclick=()=>panel(toolbar.hidden);
+$('#close').onclick=()=>{panel(false);manage.focus();};
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!toolbar.hidden){panel(false);manage.focus();}
+});
+window.addEventListener('pagehide',()=>{resetAfter(0);});
+window.addEventListener('pageshow',event=>{if(event.persisted)display(0);});
+resetAfter(0);display(0);
+pathBox.value=defaultPath;
+$('#folderSettings').hidden=!localOrigin;
+$('#allow').onclick=reconnect;
+linkBtn.onclick=saveLocation;
+pathBox.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveLocation();}});
+pathBox.addEventListener('input',()=>note(''));
+notifyDb();
+restore();
+
+})();
+</script>
+
+</body></html>

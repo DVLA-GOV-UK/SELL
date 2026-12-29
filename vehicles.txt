@@ -1,0 +1,7 @@
+# Offline vehicle database - use fictional practice details only.
+# One record per line. Edit in Notepad, save as UTF-8, and keep the | separators.
+# Registration|V5C document reference (11 digits)|Make|Model|Colour
+# The registration and document reference together must be unique.
+# Lines beginning with # are notes. You can replace or delete the examples.
+AB12 CDE|12345678901|FORD|FOCUS|BLUE
+XY34 ZZZ|01234567890|TOYOTA|YARIS|SILVER
