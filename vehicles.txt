@@ -5,3 +5,4 @@
 # Lines beginning with # are notes. You can replace or delete the examples.
 AB12 CDE|12345678901|FORD|FOCUS|BLUE
 XY34 ZZZ|01234567890|TOYOTA|YARIS|SILVER
+XY34 ZZZ|01234567890|TOYOTA|YARIS|SILVER
