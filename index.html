@@ -1193,6 +1193,8 @@ Title
 </label><input class="govuk-input govuk-input--width-20 uppercase" autocomplete="off" maxlength="25" type="text" name="forename" id="wizard_change_keeper_capture_new_keeper_information_forename" spellcheck="false">
 </div><div class="govuk-form-group"><label class="govuk-label" for="wizard_change_keeper_capture_new_keeper_information_surname"><div>Last Name</div>
 </label><input class="govuk-input govuk-input--width-20 uppercase" autocomplete="off" maxlength="25" type="text" name="surname" id="wizard_change_keeper_capture_new_keeper_information_surname" spellcheck="false">
+</div><div class="govuk-form-group"><label class="govuk-label" for="date_of_sale">Date of sale</label>
+<input class="govuk-input govuk-input--width-10" type="date" name="date_of_sale" id="date_of_sale" autocomplete="off">
 </div>
 <div class="govuk-form-group">
 <label class="govuk-label" for="keeper-address">Address</label>
@@ -1285,7 +1287,7 @@ Warning
     <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Colour</dt><dd class="govuk-summary-list__value" id="practice-colour"></dd></div>
    </dl>
   </div>
-  <button type="button" class="govuk-button" id="confirm-sale">Confirm sale</button>
+  <button type="button" class="govuk-button" data-step="0">Start again</button>
  </div></div>
  </main>
 </div>
@@ -1417,7 +1419,7 @@ function finishPractice(){
  $('#practice-name').textContent=keeperName.toUpperCase();
  $('#practice-address').textContent=val(8,'address').toUpperCase()||'Not entered';
  $('#practice-email').textContent=val(6,'email_receipt_decision')==='true'?val(6,'email_address')||'Not entered':'Not entered';
- $('#practice-sale-date').textContent=(function(){try{return val(4,'date_of_sale')||'Not entered';}catch(e){return 'Not entered';}})();
+ $('#practice-sale-date').textContent=val(8,'date_of_sale')||'Not entered';
  $('#practice-reg').textContent=vehicle?vehicle.registration||'':'';
  $('#practice-make').textContent=vehicle?vehicle.make||'':'';
  $('#practice-model').textContent=vehicle?vehicle.model||'':'';
@@ -1768,6 +1770,7 @@ function submit(){
   if(t==='OTHER'&&!val(8,'other_title'))return report('Enter the other title.',field(8,'other_title'));
   if(!val(8,'forename'))return report('Enter the first name(s).',field(8,'forename'));
   if(!val(8,'surname'))return report('Enter the last name.',field(8,'surname'));
+  if(!val(8,'date_of_sale'))return report('Enter the date of sale.',field(8,'date_of_sale'));
  }
  move(page+1);
 }
@@ -1788,7 +1791,6 @@ document.addEventListener('input',e=>{
 });
 document.addEventListener('click',e=>{
  const a=e.target.closest('a,button');if(!a)return;
- if(a.id==='confirm-sale'){e.preventDefault();display(9);return;}
  if(a.hasAttribute('data-step')){e.preventDefault();move(Number(a.dataset.step));}
  else if(a.hasAttribute('data-db')){e.preventDefault();choose(false);}
  else if(a.hasAttribute('data-reference')){e.preventDefault();report('This link was not saved with the nine offline pages. Use Back or continue on this page.',null,true);}
